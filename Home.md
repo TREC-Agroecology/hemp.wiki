@@ -1,1 +1,3 @@
-Welcome to the hemp wiki!
+- Link to methods and research status here
+- Communication Plan
+
