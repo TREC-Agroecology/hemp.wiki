@@ -1,8 +1,11 @@
 Project Information Overview
 _
 Project Objectives - To determine hemp response to applied nitrogen.
+
 Project Description - 
+
 Project Protocol -
+
 Field Design - RCB with 4 reps. Blocked by replication.
 Field Diagrams - 
 Treatments - 18 experimental units.
