@@ -111,13 +111,13 @@ Label Name - SUPER FRUITER.
 
 Analysis rates (NPK, etc.) -
 
-Application rate per acre -
+Application rate per acre - 
 
 Application method (banded on top of the bed, soil incorporation, etc.) - Soil incorporation for the first application. 
 
-Application timing and frequency -
+Application timing and frequency - 
 
-Lab or field personnel
+Lab or field personnel - Ajit and Daniel. 
 
 
 -To Do -  Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
@@ -127,17 +127,17 @@ Lab or field personnel
 
 ### Pesticide Application
 
-Label Name -
+Label Name - NA.
 
-Active ingredient(s) and concentration -
+Active ingredient(s) and concentration - NA.
 
-Application rate per acre -
+Application rate per acre - NA.
 
-Application method (pre-plant broadcast incorporated, shank or drip applied, etc.) -
+Application method (pre-plant broadcast incorporated, shank or drip applied, etc.) - NA.
 
-Application timing and frequency -
+Application timing and frequency - NA.
 
-Lab or field personnel
+Lab or field personnel - NA.
 
 
 - To Do -  Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
@@ -155,15 +155,15 @@ Lab or field personnel
 
 Research treatment application -
 
-Weeding -
+Weeding - Hand cultivation. 
 
-Scouting -
+Scouting - Weekly for volunteers outside of plots. 
 
-Sampling -
+Sampling - tentative schedule found here: [Sampling efforts schedule](https://github.com/TREC-Agroecology/hemp/issues/75)
 
-Harvesting and Sampling -
+Harvesting and Sampling - 
 
-Project removal-
+Project removal - 
 
 
 To Do - Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
