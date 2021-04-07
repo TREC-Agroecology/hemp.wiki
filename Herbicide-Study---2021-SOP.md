@@ -1,63 +1,108 @@
 ### Project Objectives -
 
 Project Description -
+
 Project Protocol -
+
 Field Design -
+
 Field Diagrams -
+
 Projected Start Date-
+
 Projected End Date-
+
 Project Manager(s)-
+
 Projected Planting Date-
+
 Crop(s)-
+
 Irrigation -
+
 Applications -
+
 Planting methods -
+
 Data Collection & Sampling -
+
 Project Maintenance -
+
 Equipment needed -
+
 Field crew assistance -
+
 
 ### Land Request
 
 Preferred block-
+
 Section-
+
 Area/Acres requested-
+
 Greenhouse -
-_
-To Do
+
+
+To Do -
+
 Complete TREC Land Request
+
 Complete TREC Greenhouse Request
+
 Request faculty sponsor to complete UFarm request.
+
 
 ### Land Preparation
 
 Cultivation (mowing, moldboard plow, disc and level the field, form raised beds, drilling holes, etc.) -
+
 Row Length -
+
 In-Row Spacing
+
 Between-Row Spacing -
+
 Field Buffers -
+
 Seeding? (Direct, Broadcast, Incorporated, Drill, Earthway, etc.) -
+
 Transplants? -
+
 Support Structure (Rebar, String, etc.) -
+
 Plastic Mulch? -
+
 Full image of field layout, design, and plot arrangement -
+
 Date to complete land preparation -
-_
-To Do
+
+
+To Do -
+
 Complete TREC field preparation request
+
 Row Crop
+
 Plastic Culture
+
 Fruit Crop
 
 ### Irrigation
 
 Drip Tape? (drip placement, emitter spacing, flow-rate GPM/100 ft., etc.) -
+
 Solid set? (overhead irrigation, microsprinkler) -
+
 Irrigation Timing (frequency and trigger) -
+
 Irrigation Amount (per application) -
-_
-To Do
+
+
+To Do - 
+
 Complete TREC field work request for irrigation.
+
 
 ### Fertilizer Application
 
