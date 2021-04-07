@@ -47,13 +47,13 @@ Area/Acres requested- Total area: L 70' x W 67'. (0.11 ac). x 2 Early Planting D
 
 Greenhouse - NA.
 
-To Do -
+To Do - Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
 
-- [] Complete TREC Land Request
+-[] Complete TREC Land Request
 
-- [] Complete TREC Greenhouse Request
+-[] Complete TREC Greenhouse Request
 
-- [] Request faculty sponsor to complete UFarm request.
+-[] Request faculty sponsor to complete UFarm request.
 
 
 ### Land Preparation
@@ -81,11 +81,11 @@ Full image of field layout, design, and plot arrangement - Yes, on TEAMS.
 Date to complete land preparation - 4/23/2021. 
 
 
-To Do -
+To Do -  Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
 
-- [] Complete TREC field preparation request
+-[] Complete TREC field preparation request
 
-- [] Row Crop
+-[] Row Crop
 
 ### Irrigation
 
@@ -99,7 +99,7 @@ Irrigation Timing (frequency and trigger) -
 Irrigation Amount (per application) -
 
 
-To Do b-
+To Do -  Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
 
 Complete TREC field work request for irrigation.
 
@@ -119,9 +119,9 @@ Application timing and frequency -
 Lab or field personnel
 
 
-To Do -
+To Do -  Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
 
-Fertilizer request form
+-[] Fertilizer request form
 
 
 ### Pesticide Application
@@ -139,15 +139,15 @@ Application timing and frequency -
 Lab or field personnel
 
 
-To Do n-
+To Do -  Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
 
-Worker Protection Standard Training -
+-[] Worker Protection Standard Training -
 
-Review "Training Workers and Handlers under the 2016 Revision Requirements" by Frederick M. Fishel.
+-[] Review "Training Workers and Handlers under the 2016 Revision Requirements" by Frederick M. Fishel.
 
-Found in the TREC network Unit drive > TREC Pesticide Use information > WPS information
+-[] Found in the TREC network Unit drive > TREC Pesticide Use information > WPS information
 
-Pesticide request form
+-[] Pesticide request form
 
 
 ### Project Maintenance Events
@@ -165,11 +165,11 @@ Harvesting and Sampling -
 Project removal-
 
 
-To Do -
+To Do - Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
 
-Equipment Request -
+-[] Equipment Request -
 
-Complete TREC field work request well ahead of maintenance events.
+-[] Complete TREC fieldwork request well ahead of maintenance events.
 
 
 ### Data Collection & Sampling
