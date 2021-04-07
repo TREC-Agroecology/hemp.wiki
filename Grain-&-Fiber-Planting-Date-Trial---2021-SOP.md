@@ -1,12 +1,16 @@
-### Project Objectives - To evaluate varieties by planting dates. 
+### Project Objectives - To evaluate varieties by four (4) planting dates. 
 
-Project Description - 
+Project Description - Early Planting Date Trial (4/26/2021).
 
-Project Protocol -
+Project Protocol - Two (2) Early and two (2) Late Planting Dates to be evaluated. 
 
 Field Design - 
+6 varieties x 4 reps x 2 dates. (20 trt).
+Field size: L 70' x W 30'.
+Plot size: L 10' x W 6'. (60 sqft).
+*Total area: L 70' x W 67'. (0.11 ac).
 
-Field Diagrams - 
+Field Diagrams - Maps can be found on TEAMS. 
 
 Projected Start Date- Mid-April, Early-May.
 
@@ -14,19 +18,19 @@ Projected End Date- September/October.
 
 Project Manager(s)- Daniel, Ajit.
 
-Projected Planting Date- May 1st, 2021 (5/1/2021).
+Projected Planting Date- April 26, 2021 (4/26/2021).
 
-Crop(s)- Hemp. 
+Crop(s)- Hemp (Grain and Fiber). 
 
 Irrigation - Solid set: over-head sprinklers.
 
-Applications -
+Applications - Pre planting P and K. During trial N. 
 
 Planting methods - By hand or planters. 
 
-Data Collection & Sampling -
+Data Collection & Sampling - Emergence, Stand count, Height, Flowering, Sex ratio, Seed hardening. TBD. 
 
-Project Maintenance -
+Project Maintenance - Weeding/cultivation between rows. 
 
 Equipment needed - Moldboard plow, Harrow disk, others - TBD.
 
@@ -39,17 +43,17 @@ Preferred block- Block 1.
 
 Section- SE and SW Corner.
 
-Area/Acres requested- Total area: L 60' x W 67'. (0.09 ac). x 2 = (0.18 ac). 
+Area/Acres requested- Total area: L 70' x W 67'. (0.11 ac). x 2 = (0.22 ac). 
 
 Greenhouse - NA.
 
 To Do -
 
-Complete TREC Land Request
+[] Complete TREC Land Request
 
-Complete TREC Greenhouse Request
+[] Complete TREC Greenhouse Request
 
-Request faculty sponsor to complete UFarm request.
+[] Request faculty sponsor to complete UFarm request.
 
 
 ### Land Preparation
