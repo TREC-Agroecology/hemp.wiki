@@ -35,7 +35,7 @@ Equipment needed - Moldboard plow, Harrow disk, Row marker, others - TBD.
 Field crew assistance - Yes. For irrigation and land preparation. 
 
 
-# Land Request
+### Land Request
 
 
 Preferred block- Block 1. 
@@ -54,7 +54,7 @@ To Do
 
 
 
-#Land Preparation
+### Land Preparation
 
 
 Cultivation (mowing, moldboard plow, disc and level the field, form raised beds, drilling holes, etc.) -
@@ -89,7 +89,7 @@ Plastic Culture
 Fruit Crop
 
 
-#Irrigation
+### Irrigation
 
 
 Drip Tape? (drip placement, emitter spacing, flow-rate GPM/100 ft., etc.) - NA.
@@ -105,7 +105,7 @@ To Do
 - [ ] Complete TREC fieldwork request for irrigation.
 
 
-#Fertilizer Application
+### Fertilizer Application
 
 
 Label Name -
@@ -125,7 +125,7 @@ To Do
 - [ ] Fertilizer request form
 
 
-#Pesticide Application
+### Pesticide Application
 
 
 Label Name -
@@ -148,7 +148,7 @@ Found in the TREC network Unit drive > TREC Pesticide Use information > WPS info
 - [ ] Pesticide request form
 
 
-#Project Maintenance Events
+### Project Maintenance Events
 
 
 Research treatment application -
@@ -169,7 +169,7 @@ To Do
 - [ ] Complete TREC fieldwork request well ahead of maintenance events.
 
 
-#Data Collection & Sampling
+### Data Collection & Sampling
 
 
 Database - TEAMS, GitHub. 
@@ -206,7 +206,7 @@ Logistics -
 Sample processing and analysis - 
 
 
-#Contingencies
+### Contingencies
 
 
 What important decisions are next to be made or remain a challenge?
