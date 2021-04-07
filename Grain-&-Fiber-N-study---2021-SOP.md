@@ -1,6 +1,4 @@
-Project Information Overview
-_
-Project Objectives - To determine hemp response to applied nitrogen.
+#Project Objectives - To determine hemp response to applied nitrogen.
 
 Project Description - 
 
@@ -36,9 +34,9 @@ Equipment needed - Moldboard plow, Harrow disk, Row marker, others - TBD.
 
 Field crew assistance - Yes. For irrigation and land preparation. 
 
-_
-Land Request
-_
+
+#Land Request
+
 
 Preferred block- Block 1. 
 
@@ -55,9 +53,9 @@ To Do
 - [ ] Request faculty sponsor to complete UFarm request.
 
 
-_
-Land Preparation
-_
+
+#Land Preparation
+
 
 Cultivation (mowing, moldboard plow, disc and level the field, form raised beds, drilling holes, etc.) -
 
@@ -90,9 +88,9 @@ Row Crop
 Plastic Culture
 Fruit Crop
 
-_
-Irrigation
-_
+
+#Irrigation
+
 
 Drip Tape? (drip placement, emitter spacing, flow-rate GPM/100 ft., etc.) - NA.
 
@@ -106,9 +104,9 @@ _
 To Do
 - [ ] Complete TREC fieldwork request for irrigation.
 
-_
-Fertilizer Application
-_
+
+#Fertilizer Application
+
 
 Label Name -
 
@@ -126,9 +124,9 @@ _
 To Do
 - [ ] Fertilizer request form
 
-_
-Pesticide Application
-_
+
+#Pesticide Application
+
 
 Label Name -
 
@@ -149,9 +147,9 @@ Review "Training Workers and Handlers under the 2016 Revision Requirements" by F
 Found in the TREC network Unit drive > TREC Pesticide Use information > WPS information
 - [ ] Pesticide request form
 
-_
-Project Maintenance Events
-_
+
+#Project Maintenance Events
+
 
 Research treatment application -
 
@@ -169,10 +167,10 @@ _
 To Do
 - [ ] Equipment Request
 - [ ] Complete TREC fieldwork request well ahead of maintenance events.
-_
 
-Data Collection & Sampling
-_
+
+#Data Collection & Sampling
+
 
 Database - TEAMS, GitHub. 
 
@@ -207,9 +205,9 @@ Logistics -
 
 Sample processing and analysis - 
 
-_
-Contingencies
-_
+
+#Contingencies
+
 
 What important decisions are next to be made or remain a challenge?
 
