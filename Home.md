@@ -1,4 +1,7 @@
-- Link to methods and research status here
+Welcome to the hemp wiki!
+
+This is the organizing location for the hemp experiments. Browse the pages of the wiki to stay up-to-date on our methods and research activities.
+
 - [Communication Plan](https://github.com/TREC-Agroecology/hemp/wiki/Communication-Plan)
 
 ### Project SOPs
