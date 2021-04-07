@@ -1,4 +1,4 @@
-## Project Objectives - To determine hemp response to applied nitrogen.
+# Project Objectives - To determine hemp response to applied nitrogen.
 
 Project Description - 
 
@@ -35,7 +35,7 @@ Equipment needed - Moldboard plow, Harrow disk, Row marker, others - TBD.
 Field crew assistance - Yes. For irrigation and land preparation. 
 
 
-#Land Request
+# Land Request
 
 
 Preferred block- Block 1. 
