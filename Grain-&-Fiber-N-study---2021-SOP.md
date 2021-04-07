@@ -7,27 +7,47 @@ Project Description -
 Project Protocol -
 
 Field Design - RCB with 4 reps. Blocked by replication.
+
 Field Diagrams - 
+
 Treatments - 18 experimental units.
+
 Projected Start Date- Mid-April, Early-May. 
+
 Projected End Date-  September/October.
+
 Project Manager(s)- Daniel, Ajit.
+
 Projected Planting Date- May 1st, 2021 (5/1/2021). 
+
 Crop(s)- Hemp: Grain and Fiber. cv. Carmagnola Selezionata, grain/fiber, S. Europe (44°N). Yuma, grain/fiber, S. China (10-34°N)
+
 Irrigation - Solid set: over-head sprinklers. 
+
 Applications - 
+
 Planting methods - 
+
 Data Collection & Sampling -
+
 Project Maintenance -
+
 Equipment needed - Moldboard plow, Harrow disk, Row marker, others - TBD.
+
 Field crew assistance - Yes. For irrigation and land preparation. 
+
 _
 Land Request
 _
+
 Preferred block- Block 1. 
+
 Section- NW. 
+
 Area/Acres requested- Field size: L 260' x W 110'. (0.66 ac).
+
 Greenhouse - N/A. 
+
 _
 To Do
 - [ ] Complete TREC Land Request
@@ -38,91 +58,159 @@ To Do
 _
 Land Preparation
 _
+
 Cultivation (mowing, moldboard plow, disc and level the field, form raised beds, drilling holes, etc.) -
+
 Row Length - 25 ft.
+
 In-Row Spacing -  4-6 inches. 
+
 Between-Row Spacing -
+
 Field Buffers - 10 ft. 
+
 Plot size - 12 ft wide (4 rows) x 25 ft long (300 ft2) x 18 trts x 4 reps = 216 ft wide x 130 ft long.
+
 Seeding? (Direct, Broadcast, Incorporated, Drill, Earthway, etc.) - direct. 
+
 Transplants? - No. 
+
 Support Structure (Rebar, String, etc.) - NA. 
+
 Plastic Mulch? - NA.
+
 Full image of field layout, design, and plot arrangement -
+
 Date to complete land preparation - 4/30-5/3.
+
 _
 To Do
 - [ ] Complete TREC field preparation request
 Row Crop
 Plastic Culture
 Fruit Crop
+
 _
 Irrigation
 _
+
 Drip Tape? (drip placement, emitter spacing, flow-rate GPM/100 ft., etc.) - NA.
+
 Solid set? (overhead irrigation, microsprinkler) - Solid set - overhead.
+
 Irrigation Timing (frequency and trigger) - As needed** [Once per week for first 2-3 weeks to germinate and establish**].
+
 Irrigation Amount (per application) - 1 inch/ TBD.
+
 _
 To Do
 - [ ] Complete TREC fieldwork request for irrigation.
+
 _
 Fertilizer Application
 _
+
 Label Name -
+
 Analysis rates (NPK, etc.) -
+
 Application rate per acre - 1.	0 lbs N/ac 2.	50 lbs N/ac 3.	100 lbs N/ac 4.	150 lbs N/ac 5.	200 lbs N/ac 6.	250 lbs N/ac.
+
 Application method (banded on top of the bed, soil incorporation, etc.) - Pre-plant incorporated - except nitrogen. 
+
 Application timing and frequency - TBD.
+
 Lab or field personnel - Daniel and Ajit. 
+
 _
 To Do
 - [ ] Fertilizer request form
+
 _
 Pesticide Application
 _
+
 Label Name -
+
 Active ingredient(s) and concentration -
+
 Application rate per acre -
+
 Application method (pre-plant broadcast incorporated, shank or drip applied, etc.) -
+
 Application timing and frequency -
+
 Lab or field personnel - 
+
 _
 To Do
 - [ ] Worker Protection Standard Training
 Review "Training Workers and Handlers under the 2016 Revision Requirements" by Frederick M. Fishel.
 Found in the TREC network Unit drive > TREC Pesticide Use information > WPS information
 - [ ] Pesticide request form
+
 _
 Project Maintenance Events
 _
+
 Research treatment application -
+
 Weeding - **TBD** PRE: Dual Magnum.** POST: cultivation or hooded applications.
+
 Scouting -
+
 Sampling -
+
 Harvesting and Sampling -
+
 Project removal-
+
 _
 To Do
 - [ ] Equipment Request
 - [ ] Complete TREC fieldwork request well ahead of maintenance events.
 _
+
 Data Collection & Sampling
 _
+
 Database - TEAMS, GitHub. 
-Data type - 1. 	Rainfall, irrigation, temperature 2. 	Soil moisture 3. 	Mehlich 3 P, pre-plant, 0-6”, block-level 4. 	Total N (dry combustion), pre-plant, 0-6”, block-level 5. 	NO3- & NH4+, pre-plant, 0-6”, block-level 6. 	SOM, pre-plant, 0-6”, block-level 7. 	Soil water holding capacity 8. 	Plants/m2 after emergence 9. 	Leaf tissue nutrient concentrations  (N & P) i.	Stage 1 ii.	Stage 2 iii.	Stage 3 iv.	Stage 4 v.	Stage 5 10. 	Biomass at harvest 11. 	Yield , moisture, test weight 12. 	Mehlich 3 P, post-harvest, 0-6”, plot-level 13. 	Total N (dry combustion), post-harvest, 0-6”, plot-level 14. 	NO3- & NH4+, post-harvest, 0-6”, plot-level 15. 	SOM, post-harvest, 0-6”, plot-level.
+
+Data type - 
+1. 	Rainfall, irrigation, temperature 
+2. 	Soil moisture 
+3. 	Mehlich 3 P, pre-plant, 0-6”, block-level 
+4. 	Total N (dry combustion), pre-plant, 0-6”, block-level 
+5. 	NO3- & NH4+, pre-plant, 0-6”, block-level 
+6. 	SOM, pre-plant, 0-6”, block-level 
+7. 	Soil water holding capacity 
+8. 	Plants/m2 after emergence 
+9. 	Leaf tissue nutrient concentrations  (N & P) i.	Stage 1 ii.	Stage 2 iii.	Stage 3 iv.	Stage 4 v.	Stage 5 
+10. 	Biomass at harvest 
+11. 	Yield , moisture, test weight 
+12. 	Mehlich 3 P, post-harvest, 0-6”, plot-level 
+13. 	Total N (dry combustion), post-harvest, 0-6”, plot-level 
+14. 	NO3- & NH4+, post-harvest, 0-6”, plot-level 
+15. 	SOM, post-harvest, 0-6”, plot-level.
+
 Data storage -
+
 Metadata -
+
 Data collection - 
+
 Protocols -
+
 Timing -
-Logistics
+
+Logistics - 
+
 Sample processing and analysis - 
-Protocols -
-Timing -
-Logistics -
+
 _
 Contingencies
 _
+
 What important decisions are next to be made or remain a challenge?
+
 What could possibly go wrong?
