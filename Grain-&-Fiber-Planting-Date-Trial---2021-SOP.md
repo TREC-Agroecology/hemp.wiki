@@ -47,7 +47,8 @@ Area/Acres requested- Total area: L 70' x W 67'. (0.11 ac). x 2 Early Planting D
 
 Greenhouse - NA.
 
-To Do - Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
+
+- To Do - Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
 
 -[] Complete TREC Land Request
 
@@ -81,7 +82,7 @@ Full image of field layout, design, and plot arrangement - Yes, on TEAMS.
 Date to complete land preparation - 4/23/2021. 
 
 
-To Do -  Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
+- To Do -  Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
 
 -[] Complete TREC field preparation request
 
@@ -90,36 +91,36 @@ To Do -  Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
 ### Irrigation
 
 
-Drip Tape? (drip placement, emitter spacing, flow-rate GPM/100 ft., etc.) -
+Drip Tape - (drip placement, emitter spacing, flow-rate GPM/100 ft., etc.) - Solid set. 
 
-Solid set? (overhead irrigation, microsprinkler) -
+Solid set - (overhead irrigation, micro-sprinkler) - NA.
 
-Irrigation Timing (frequency and trigger) -
+Irrigation Timing (frequency and trigger) - Once a week, if 1" of rainfall has not occurred already - TBD. Trigger - Soil moisture probes reading `dry`.  TBD. 
 
-Irrigation Amount (per application) -
+Irrigation Amount (per application) -1" - TBD. 
 
 
-To Do -  Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
+- To Do -  Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
 
-Complete TREC field work request for irrigation.
+-[] Complete TREC field work request for irrigation.
 
 
 ### Fertilizer Application
 
-Label Name -
+Label Name - SUPER FRUITER. 
 
 Analysis rates (NPK, etc.) -
 
 Application rate per acre -
 
-Application method (banded on top of the bed, soil incorporation, etc.) -
+Application method (banded on top of the bed, soil incorporation, etc.) - Soil incorporation for the first application. 
 
 Application timing and frequency -
 
 Lab or field personnel
 
 
-To Do -  Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
+-To Do -  Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
 
 -[] Fertilizer request form
 
@@ -139,7 +140,7 @@ Application timing and frequency -
 Lab or field personnel
 
 
-To Do -  Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
+- To Do -  Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
 
 -[] Worker Protection Standard Training -
 
@@ -174,11 +175,11 @@ To Do - Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
 
 ### Data Collection & Sampling
 
-Database -
+Database - TEAMS, GitHub. 
 
 Data type -
 
-Data storage -
+Data storage - 
 
 Metadata -
 
