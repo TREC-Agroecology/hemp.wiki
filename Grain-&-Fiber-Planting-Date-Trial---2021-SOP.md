@@ -1,4 +1,4 @@
-### Project Objectives - To evaluate varieties by four (4) planting dates. 
+### Project Objectives - To evaluate hemp (Cannabis sativa) varieties by four (4) planting dates. 
 
 Project Description - Early Planting Date Trial (4/26/2021).
 
@@ -43,54 +43,49 @@ Preferred block- Block 1.
 
 Section- SE and SW Corner.
 
-Area/Acres requested- Total area: L 70' x W 67'. (0.11 ac). x 2 = (0.22 ac). 
+Area/Acres requested- Total area: L 70' x W 67'. (0.11 ac). x 2 Early Planting Dates = (0.22 ac). 
 
 Greenhouse - NA.
 
 To Do -
 
-[] Complete TREC Land Request
+- [] Complete TREC Land Request
 
-[] Complete TREC Greenhouse Request
+- [] Complete TREC Greenhouse Request
 
-[] Request faculty sponsor to complete UFarm request.
+- [] Request faculty sponsor to complete UFarm request.
 
 
 ### Land Preparation
 
 Cultivation (mowing, moldboard plow, disc and level the field, form raised beds, drilling holes, etc.) -
 
-Row Length -
+Row Length - 70'
 
-In-Row Spacing -
+In-Row Spacing - 
 
-Between-Row Spacing -
+Between-Row Spacing - 2'
 
-Field Buffers - 40'. 
+Field Buffers - 30-40'
 
-Seeding? (Direct, Broadcast, Incorporated, Drill, Earthway, etc.) - Yes. 
+Seeding - (Direct, Broadcast, Incorporated, Drill, Earthway, etc.) - Yes, Direct sown by hand or planters.
 
-Transplants? - No. 
+Transplants - No. 
 
-Support Structure (Rebar, String, etc.) - 
+Support Structure (Rebar, String, etc.) - NA.
 
-Plastic Mulch? - No. 
+Plastic Mulch - NA.
 
-Full image of field layout, design, and plot arrangement -
+Full image of field layout, design, and plot arrangement - Yes, on TEAMS.
 
-Date to complete land preparation -
+Date to complete land preparation - 4/23/2021. 
 
 
 To Do -
 
-Complete TREC field preparation request
+- [] Complete TREC field preparation request
 
-Row Crop
-
-Plastic Culture
-
-Fruit Crop
-
+- [] Row Crop
 
 ### Irrigation
 
