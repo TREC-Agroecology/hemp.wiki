@@ -1,0 +1,120 @@
+### Project Objectives - To determine hemp response to applied nitrogen.
+
+Project Description - 
+Project Protocol -
+Field Design - RCB with 4 reps. Blocked by replication.
+Field Diagrams - 
+Projected Start Date- Mid-April, Early-May. 
+Projected End Date-  September/October.
+Project Manager(s)- Daniel, Ajit.
+Projected Planting Date- May 1st, 2021 (5/1/2021). 
+Crop(s)- Hemp: Essential oil - cv. Wife, CBD, Manitoba (45°N)
+Irrigation - Drip-tape and possibly Solid set: over-head sprinklers.
+Applications - 
+Planting methods -
+Data Collection & Sampling -
+Project Maintenance -
+Equipment needed - Moldboard plow, Harrow disk, others - TBD.
+Field crew assistance - Yes. For irrigation and land preparation.
+
+### Land Request
+
+Preferred block- Block 10. 
+Section- East* TBD.
+Area/Acres requested- L 236' x W 156'. (0.85 ac).
+Greenhouse - 
+_
+To Do
+Complete TREC Land Request
+Complete TREC Greenhouse Request
+Request faculty sponsor to complete UFarm request.
+
+### Land Preparation
+
+Cultivation (mowing, moldboard plow, disc and level the field, form raised beds, drilling holes, etc.) -
+Row Length - 25 ft.
+In-Row Spacing -  4-6 inches. 
+Between-Row Spacing -
+Field Buffers - 10 ft. 
+Seeding? (Direct, Broadcast, Incorporated, Drill, Earthway, etc.) - direct. 
+Transplants? - No. 
+Support Structure (Rebar, String, etc.) - NA. 
+Plastic Mulch? - NA.
+Full image of field layout, design, and plot arrangement -
+Date to complete land preparation - 
+_
+To Do
+Complete TREC field preparation request
+Row Crop
+Plastic Culture
+Fruit Crop
+
+### Irrigation
+
+Drip Tape? (drip placement, emitter spacing, flow-rate GPM/100 ft., etc.) - Drip tape. 2 lines per bed*?
+Solid set? (overhead irrigation, microsprinkler) - Solid set - overhead.
+Irrigation Timing (frequency and trigger) - As needed** [Once per week for first 2-3 weeks to germinate and establish**].
+Irrigation Amount (per application) - 1 inch. 
+_
+To Do
+Complete TREC field work request for irrigation.
+
+### Fertilizer Application
+
+Label Name -
+Analysis rates (NPK, etc.) -
+Application rate per acre - 1.	0 lbs N/ac 2.	50 lbs N/ac 3.	100 lbs N/ac 4.	150 lbs N/ac 5.	200 lbs N/ac 6.	250 lbs N/ac.
+Application method (banded on top of the bed, soil incorporation, etc.) - Pre-plant incorporated - except nitrogen. 
+Application timing and frequency -
+Lab or field personnel
+_
+To Do
+Fertilizer request form
+
+### Pesticide Application
+
+Label Name -
+Active ingredient(s) and concentration -
+Application rate per acre -
+Application method (pre-plant broadcast incorporated, shank or drip applied, etc.) -
+Application timing and frequency -
+Lab or field personnel
+_
+To Do
+Worker Protection Standard Training
+Review "Training Workers and Handlers under the 2016 Revision Requirements" by Frederick M. Fishel.
+Found in the TREC network Unit drive > TREC Pesticide Use information > WPS information
+Pesticide request form
+
+### Project Maintenance Events
+
+Research treatment application -
+Weeding - PRE: Dual Magnum.** POST: cultivation or hooded applications.
+Scouting -
+Sampling -
+Harvesting and Sampling -
+Project removal-
+_
+To Do
+Equipment Request
+Complete TREC fieldwork request well ahead of maintenance events.
+
+### Data Collection & Sampling
+
+Database - TEAMS, GitHub. 
+Data type - 1. 	Rainfall, irrigation, temperature 2. 	Soil moisture 3. 	Mehlich 3 P, pre-plant, 0-6”, block-level 4. 	Total N (dry combustion), pre-plant, 0-6”, block-level 5. 	NO3- & NH4+, pre-plant, 0-6”, block-level 6. 	SOM, pre-plant, 0-6”, block-level 7. 	Soil water holding capacity 8. 	Plants/m2 after emergence 9. 	Leaf tissue nutrient concentrations  (N & P) i.	Stage 1 ii.	Stage 2 iii.	Stage 3 iv.	Stage 4 v.	Stage 5 10. 	Biomass at harvest 11. 	Yield , moisture, test weight 12. 	Mehlich 3 P, post-harvest, 0-6”, plot-level 13. 	Total N (dry combustion), post-harvest, 0-6”, plot-level 14. 	NO3- & NH4+, post-harvest, 0-6”, plot-level 15. 	SOM, post-harvest, 0-6”, plot-level.
+Data storage -
+Metadata -
+Data collection
+Protocols -
+Timing -
+Logistics
+Sample processing and analysis
+Protocols -
+Timing -
+Logistics -
+
+### Contingencies
+
+What important decisions are next to be made or remain a challenge?
+What could possibly go wrong?
