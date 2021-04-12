@@ -1,10 +1,10 @@
 ### Project Objectives - To evaluate hemp (Cannabis sativa) varieties by four (4) planting dates. 
 
-Project Description - Early Planting Date Trial (4/26/2021).
+- Project Description - Early Planting Date Trial (4/26/2021).
 
-Project Protocol - Two (2) Early and two (2) Late Planting Dates to be evaluated. 
+- Project Protocol - Two (2) Early and two (2) Late Planting Dates to be evaluated. 
 
-Field Design - 
+- Field Design - 
 6 varieties x 4 reps x 2 dates. (20 trt).
 
 Field size: L 75' x W 42'.
@@ -13,42 +13,42 @@ Plot size: L 10' x W 6'. (60 sqft).
 
 *Total area: L 75' x W 84'. (0.14 ac).
 
-Field Diagrams - Maps can be found on TEAMS. 
+- Field Diagrams - Maps can be found on TEAMS. 
 
-Projected Start Date- Mid-April, Early-May.
+- Projected Start Date- Mid-April, Early-May.
 
-Projected End Date- September/October.
+- Projected End Date- September/October.
 
-Project Manager(s)- Daniel, Ajit.
+- Project Manager(s)- Daniel, Ajit.
 
-Projected Planting Date- April 26, 2021 (4/26/2021).
+- Projected Planting Date- April 26, 2021 (4/26/2021).
 
-Crop(s)- Hemp (Grain and Fiber). 
+- Crop(s)- Hemp (Grain and Fiber). 
 
-Irrigation - Solid set: over-head sprinklers.
+- Irrigation - Solid set: over-head sprinklers.
 
-Applications - Pre planting P and K. During trial N. 
+- Applications - Pre planting P and K. During trial N. 
 
-Planting methods - By hand or planters. 
+- Planting methods - By hand or planters. 
 
-Data Collection & Sampling - Emergence, Stand count, Height, Flowering, Sex ratio, Seed hardening. TBD. 
+- Data Collection & Sampling - Emergence, Stand count, Height, Flowering, Sex ratio, Seed hardening. TBD. 
 
-Project Maintenance - Weeding/cultivation between rows. 
+- Project Maintenance - Weeding/cultivation between rows. 
 
-Equipment needed - Moldboard plow, Harrow disk, others - TBD.
+- Equipment needed - Moldboard plow, Harrow disk, others - TBD.
 
-Field crew assistance - Yes. For irrigation and land preparation.
+- Field crew assistance - Yes. For irrigation and land preparation.
 
 
 ### Land Request
 
-Preferred block- Block 1.
+- Preferred block- Block 1.
 
-Section- SE and SW Corner.
+- Section- SE and SW Corner.
 
-Area/Acres requested- Total area: L 70' x W 67'. (0.11 ac). x 2 Early Planting Dates = (0.22 ac). 
+- Area/Acres requested- Total area: L 70' x W 67'. (0.11 ac). x 2 Early Planting Dates = (0.22 ac). 
 
-Greenhouse - NA.
+- Greenhouse - NA.
 
 
 - To Do - Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
@@ -62,27 +62,27 @@ Greenhouse - NA.
 
 ### Land Preparation
 
-Cultivation (mowing, moldboard plow, disc and level the field, form raised beds, drilling holes, etc.) -
+- Cultivation (mowing, moldboard plow, disc and level the field, form raised beds, drilling holes, etc.) -
 
-Row Length - 70'
+- Row Length - 70'
 
-In-Row Spacing - 
+- In-Row Spacing - 
 
-Between-Row Spacing - 2'
+- Between-Row Spacing - 2'
 
-Field Buffers - 30-40'
+- Field Buffers - 30-40'
 
-Seeding - (Direct, Broadcast, Incorporated, Drill, Earthway, etc.) - Yes, Direct sown by hand or planters.
+- Seeding - (Direct, Broadcast, Incorporated, Drill, Earthway, etc.) - Yes, Direct sown by hand or planters.
 
-Transplants - No. 
+- Transplants - No. 
 
-Support Structure (Rebar, String, etc.) - NA.
+- Support Structure (Rebar, String, etc.) - NA.
 
-Plastic Mulch - NA.
+- Plastic Mulch - NA.
 
-Full image of field layout, design, and plot arrangement - Yes, on TEAMS.
+- Full image of field layout, design, and plot arrangement - Yes, on TEAMS.
 
-Date to complete land preparation - 4/23/2021. 
+- Date to complete land preparation - 4/23/2021. 
 
 
 - To Do -  Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
@@ -93,14 +93,13 @@ Date to complete land preparation - 4/23/2021.
 
 ### Irrigation
 
+- Drip Tape - (drip placement, emitter spacing, flow-rate GPM/100 ft., etc.) - Solid set. 
 
-Drip Tape - (drip placement, emitter spacing, flow-rate GPM/100 ft., etc.) - Solid set. 
+- Solid set - (overhead irrigation, micro-sprinkler) - NA.
 
-Solid set - (overhead irrigation, micro-sprinkler) - NA.
+- Irrigation Timing (frequency and trigger) - Once a week, if 1" of rainfall has not occurred already - TBD. Trigger - Soil moisture probes reading `dry`.  TBD. 
 
-Irrigation Timing (frequency and trigger) - Once a week, if 1" of rainfall has not occurred already - TBD. Trigger - Soil moisture probes reading `dry`.  TBD. 
-
-Irrigation Amount (per application) -1" - TBD. 
+- Irrigation Amount (per application) -1" - TBD. 
 
 
 - To Do -  Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
@@ -110,17 +109,17 @@ Irrigation Amount (per application) -1" - TBD.
 
 ### Fertilizer Application
 
-Label Name - SUPER FRUITER. 
+- Label Name - SUPER FRUITER. 
 
-Analysis rates (NPK, etc.) -
+- Analysis rates (NPK, etc.) -
 
-Application rate per acre - 
+- Application rate per acre - 
 
-Application method (banded on top of the bed, soil incorporation, etc.) - Soil incorporation for the first application. 
+- Application method (banded on top of the bed, soil incorporation, etc.) - Soil incorporation for the first application. 
 
-Application timing and frequency - 
+- Application timing and frequency - 
 
-Lab or field personnel - Ajit and Daniel. 
+- Lab or field personnel - Ajit and Daniel. 
 
 
 -To Do -  Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
@@ -130,17 +129,17 @@ Lab or field personnel - Ajit and Daniel.
 
 ### Pesticide Application
 
-Label Name - NA.
+- Label Name - NA.
 
-Active ingredient(s) and concentration - NA.
+- Active ingredient(s) and concentration - NA.
 
-Application rate per acre - NA.
+- Application rate per acre - NA.
 
-Application method (pre-plant broadcast incorporated, shank or drip applied, etc.) - NA.
+- Application method (pre-plant broadcast incorporated, shank or drip applied, etc.) - NA.
 
-Application timing and frequency - NA.
+- Application timing and frequency - NA.
 
-Lab or field personnel - NA.
+- Lab or field personnel - NA.
 
 
 - To Do -  Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
@@ -156,17 +155,17 @@ Lab or field personnel - NA.
 
 ### Project Maintenance Events
 
-Research treatment application -
+- Research treatment application -
 
-Weeding - Hand cultivation. 
+- Weeding - Hand cultivation. 
 
-Scouting - Weekly for volunteers outside of plots. 
+- Scouting - Weekly for volunteers outside of plots. 
 
-Sampling - tentative schedule found here: [Sampling efforts schedule](https://github.com/TREC-Agroecology/hemp/issues/75)
+- Sampling - tentative schedule found here: [Sampling efforts schedule](https://github.com/TREC-Agroecology/hemp/issues/75)
 
-Harvesting and Sampling - 
+- Harvesting and Sampling - 
 
-Project removal - 
+- Project removal - 
 
 
 To Do - Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
@@ -178,27 +177,27 @@ To Do - Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
 
 ### Data Collection & Sampling
 
-Database - TEAMS, GitHub. 
+- Database - TEAMS, GitHub. 
 
-Data type -
+- Data type -
 
-Data storage - 
+- Data storage - 
 
-Metadata -
+- Metadata -
 
-Data collection -
+- Data collection -
 
-Protocols -
+- Protocols -
 
-Timing -
+- Timing -
 
-Logistics -
+- Logistics -
 
-Sample processing and analysis - 
+- Sample processing and analysis - 
 
 
 ### Contingencies
 
-What important decisions are next to be made or remain a challenge?
+- What important decisions are next to be made or remain a challenge?
 
-What could possibly go wrong?
+- What could possibly go wrong?
