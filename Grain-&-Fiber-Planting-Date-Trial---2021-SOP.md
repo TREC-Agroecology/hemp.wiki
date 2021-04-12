@@ -6,9 +6,12 @@ Project Protocol - Two (2) Early and two (2) Late Planting Dates to be evaluated
 
 Field Design - 
 6 varieties x 4 reps x 2 dates. (20 trt).
-Field size: L 70' x W 30'.
+
+Field size: L 75' x W 42'.
+
 Plot size: L 10' x W 6'. (60 sqft).
-*Total area: L 70' x W 67'. (0.11 ac).
+
+*Total area: L 75' x W 84'. (0.14 ac).
 
 Field Diagrams - Maps can be found on TEAMS. 
 
