@@ -1,38 +1,42 @@
-### Project Objectives - To determine hemp response to applied nitrogen.
+### Project Objectives - To determine hemp (Cannabis sativa) response to applied nitrogen. 
 
-Project Description - 
+- Project Description -  Grain & Fiber N study
 
-Project Protocol -
+- Project Protocol - 3 varieties x 6 rates x 4 reps. (18 trt).
 
-Field Design - RCB with 4 reps. Blocked by replication.
+- Field Design - RCB with 4 reps. Blocked by replication.
 
-Field Diagrams - 
+Field size: L 242' x W 160’. (0.89 ac).
 
-Treatments - 18 experimental units.
+Plot size: L 25' x W 12'. (300 sqft).
 
-Projected Start Date- Mid-April, Early-May. 
+- Field Diagrams - Maps can be found on TEAMS.
 
-Projected End Date-  September/October.
+- Treatments - eighteen (18) experimental units.
 
-Project Manager(s)- Daniel, Ajit.
+- Projected Start Date- Mid-April, Early-May.
 
-Projected Planting Date- May 1st, 2021 (5/1/2021). 
+- Projected End Date-  September/October.
 
-Crop(s)- Hemp: Grain and Fiber. cv. Carmagnola Selezionata, grain/fiber, S. Europe (44°N). Yuma, grain/fiber, S. China (10-34°N)
+- Project Manager(s)- Daniel, Ajit.
 
-Irrigation - Solid set: over-head sprinklers. 
+- Projected Planting Date- 5/6 or 5/11.
 
-Applications - 
+- Crop(s)- Hemp: Grain and Fiber. cv. Carmagnola Selezionata, grain/fiber, S. Europe (44°N). Yuma, grain/fiber, S. China (10-34°N)
 
-Planting methods - 
+- Irrigation - Solid set: over-head sprinklers. 
 
-Data Collection & Sampling -
+- Applications - 
 
-Project Maintenance -
+- Planting methods - Mounds. Seeded by hand. 
 
-Equipment needed - Moldboard plow, Harrow disk, Row marker, others - TBD.
+- Data Collection & Sampling -
 
-Field crew assistance - Yes. For irrigation and land preparation. 
+- Project Maintenance -
+
+- Equipment needed - Moldboard plow, Harrow disk, Row marker, others - TBD.
+
+- Field crew assistance - Yes. For irrigation and land preparation. 
 
 
 ### Land Request
