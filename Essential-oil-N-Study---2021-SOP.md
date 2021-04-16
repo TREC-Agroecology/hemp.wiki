@@ -1,113 +1,113 @@
-### Project Objectives - To determine hemp response to applied nitrogen.
+### Project Objectives - To determine EO hemp (Cannabis sativa) response to applied nitrogen.
 
-Project Description - 
+- Project Description - Essential oil N Study
 
-Project Protocol -
+- Project Protocol - 3 varieties x 6 rates x 4 reps. (18 trt).
 
-Field Design - RCB with 4 reps. Blocked by replication.
+- Field Design - RCB with 4 reps. Blocked by replication.
 
-Field Diagrams - 
+- Field Diagrams - Maps can be found on TEAMS.
 
-Projected Start Date- Mid-April, Early-May. 
+- Projected Start Date- Mid-April, Early-May. 
 
-Projected End Date-  September/October.
+- Projected End Date-  September/October.
 
-Project Manager(s)- Daniel, Ajit.
+- Project Manager(s)- Daniel, Ajit.
 
-Projected Planting Date- May 1st, 2021 (5/1/2021). 
+- Projected Planting Date- May 1st, 2021 (5/1/2021). 
 
-Crop(s)- Hemp: Essential oil - cv. Wife, CBD, Manitoba (45°N)
+- Crop(s)- Hemp: Essential oil - cv. Wife, CBD, Manitoba (45°N)
 
-Irrigation - Drip-tape and possibly Solid set: over-head sprinklers.
+- Irrigation - Drip-tape and possibly Solid set: over-head sprinklers.
 
-Applications - 
+- Applications - 
 
-Planting methods -
+- Planting methods -
 
-Data Collection & Sampling -
+- Data Collection & Sampling -
 
-Project Maintenance -
+- Project Maintenance -
 
-Equipment needed - Moldboard plow, Harrow disk, others - TBD.
+- Equipment needed - Moldboard plow, Harrow disk, others - TBD.
 
-Field crew assistance - Yes. For irrigation and land preparation.
+- Field crew assistance - Yes. For irrigation and land preparation.
 
 
 ### Land Request
 
-Preferred block- Block 10. 
+- Preferred block- Block 10. 
 
-Section- East* TBD.
+- Section- East side.
 
-Area/Acres requested- L 236' x W 156'. (0.85 ac).
+- Area/Acres requested- L 236' x W 156'. (0.85 ac).
 
-Greenhouse - 
+- Greenhouse - 
 
 _
 To Do
-Complete TREC Land Request
-Complete TREC Greenhouse Request
-Request faculty sponsor to complete UFarm request.
+- Complete TREC Land Request
+- Complete TREC Greenhouse Request
+- Request faculty sponsor to complete UFarm request.
 
 ### Land Preparation
 
-Cultivation (mowing, moldboard plow, disc and level the field, form raised beds, drilling holes, etc.) -
+- Cultivation (mowing, moldboard plow, disc and level the field, form raised beds, drilling holes, etc.) -
 
-Row Length - 25 ft.
+- Row Length - 25 ft.
 
-In-Row Spacing -  4-6 inches. 
+- In-Row Spacing -  8.5 inches for direct seed. 6 plants for transplants. 
 
-Between-Row Spacing -
+- Between-Row Spacing -
 
-Field Buffers - 10 ft. 
+- Field Buffers - 30 ft. 
 
-Seeding? (Direct, Broadcast, Incorporated, Drill, Earthway, etc.) - direct. 
+- Seeding? (Direct, Broadcast, Incorporated, Drill, Earthway, etc.) - direct. 
 
-Transplants? - No. 
+- Transplants? - Yes.
 
-Support Structure (Rebar, String, etc.) - NA. 
+- Support Structure (Rebar, String, etc.) - Yes, bamboo for transplants.
 
-Plastic Mulch? - NA.
+- Plastic Mulch? - NA, paper mulch will be used on transplants. 
 
-Full image of field layout, design, and plot arrangement -
+- Full image of field layout, design, and plot arrangement -
 
-Date to complete land preparation - 
+- Date to complete land preparation - 
 
 _
 To Do
-Complete TREC field preparation request
-Row Crop
-Plastic Culture
-Fruit Crop
+- Complete TREC field preparation request
+- Row Crop
+- Plastic Culture
+- Fruit Crop
 
 ### Irrigation
 
-Drip Tape? (drip placement, emitter spacing, flow-rate GPM/100 ft., etc.) - Drip tape. 2 lines per bed*?
+- Drip Tape? (drip placement, emitter spacing, flow-rate GPM/100 ft., etc.) - Drip tape. 2 lines per bed*?
 
-Solid set? (overhead irrigation, microsprinkler) - Solid set - overhead.
+- Solid set? (overhead irrigation, microsprinkler) - Solid set - overhead.
 
-Irrigation Timing (frequency and trigger) - As needed** [Once per week for first 2-3 weeks to germinate and establish**].
+- Irrigation Timing (frequency and trigger) - As needed** [Once per week for first 2-3 weeks to germinate and establish**].
 
-Irrigation Amount (per application) - 1 inch. 
+- Irrigation Amount (per application) - 1 inch. 
 
 _
 To Do
-Complete TREC field work request for irrigation.
+- Complete TREC field work request for irrigation.
 
 
 ### Fertilizer Application
 
-Label Name -
+- Label Name -
 
-Analysis rates (NPK, etc.) -
+- Analysis rates (NPK, etc.) -
 
-Application rate per acre - 1.	0 lbs N/ac 2.	50 lbs N/ac 3.	100 lbs N/ac 4.	150 lbs N/ac 5.	200 lbs N/ac 6.	250 lbs N/ac.
+- Application rate per acre - 1.	0 lbs N/ac 2.	50 lbs N/ac 3.	100 lbs N/ac 4.	150 lbs N/ac 5.	200 lbs N/ac 6.	250 lbs N/ac.
 
-Application method (banded on top of the bed, soil incorporation, etc.) - Pre-plant incorporated - except nitrogen. 
+- Application method (banded on top of the bed, soil incorporation, etc.) - Pre-plant incorporated - except nitrogen. 
 
-Application timing and frequency -
+- Application timing and frequency -
 
-Lab or field personnel
+- Lab or field personnel
 
 _
 To Do
@@ -115,55 +115,55 @@ Fertilizer request form
 
 ### Pesticide Application
 
-Label Name -
+- Label Name -
 
-Active ingredient(s) and concentration -
+- Active ingredient(s) and concentration -
 
-Application rate per acre -
+- Application rate per acre -
 
-Application method (pre-plant broadcast incorporated, shank or drip applied, etc.) -
+- Application method (pre-plant broadcast incorporated, shank or drip applied, etc.) -
 
-Application timing and frequency -
+- Application timing and frequency -
 
-Lab or field personnel
+- Lab or field personnel
 
 _
 To Do
-Worker Protection Standard Training
+- Worker Protection Standard Training
 
-Review "Training Workers and Handlers under the 2016 Revision Requirements" by Frederick M. Fishel.
+- Review "Training Workers and Handlers under the 2016 Revision Requirements" by Frederick M. Fishel.
 
-Found in the TREC network Unit drive > TREC Pesticide Use information > WPS information
+- Found in the TREC network Unit drive > TREC Pesticide Use information > WPS information
 
-Pesticide request form
+- Pesticide request form
 
 
 ### Project Maintenance Events
 
 
-Research treatment application -
+- Research treatment application -
 
-Weeding - PRE: Dual Magnum.** POST: cultivation or hooded applications.
+- Weeding - PRE: Dual Magnum.** POST: cultivation or hooded applications.
 
-Scouting -
+- Scouting -
 
-Sampling -
+- Sampling -
 
-Harvesting and Sampling -
+- Harvesting and Sampling -
 
-Project removal-
+- Project removal-
 
 _
 To Do
-Equipment Request
-Complete TREC fieldwork request well ahead of maintenance events.
+- Equipment Request
+- Complete TREC fieldwork request well ahead of maintenance events.
 
 ### Data Collection & Sampling
 
 
-Database - TEAMS, GitHub. 
+- Database - TEAMS, GitHub. 
 
-Data type - 
+- Data type - 
 1. 	Rainfall, irrigation, temperature 
 2. 	Soil moisture 
 3. 	Mehlich 3 P, pre-plant, 0-6”, block-level 
@@ -180,22 +180,22 @@ Data type -
 14. 	NO3- & NH4+, post-harvest, 0-6”, plot-level 
 15. 	SOM, post-harvest, 0-6”, plot-level.
 
-Data storage -
+- Data storage -
 
-Metadata -
+- Metadata -
 
-Data collection -
+- Data collection -
 
-Protocols -
+- Protocols -
 
-Timing -
+- Timing -
 
-Logistics - 
+- Logistics - 
 
-Sample processing and analysis -
+- Sample processing and analysis -
 
 ### Contingencies
 
-What important decisions are next to be made or remain a challenge?
+- What important decisions are next to be made or remain a challenge?
 
-What could possibly go wrong?
+- What could possibly go wrong?
