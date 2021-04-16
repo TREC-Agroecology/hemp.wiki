@@ -1,12 +1,10 @@
 ### Project Objectives -
 
-Project Description -
+Project Description - 
 
-Project Protocol -
+Project Protocol - 1 variety x 2 reps. 50' buffer between.
 
-Field Design -
-
-Field Diagrams -
+Field Diagrams - Maps can be found on TEAMS.
 
 Projected Start Date-
 
