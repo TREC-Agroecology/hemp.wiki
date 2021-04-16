@@ -26,13 +26,13 @@ Plot size: L 25' x W 12'. (300 sqft).
 
 - Irrigation - Solid set: over-head sprinklers. 
 
-- Applications - 
+- Applications - Six (6) Nitrogen treatments, split between **four (4) applications. 
 
-- Planting methods - Mounds. Seeded by hand. 
+- Planting methods - 3' Mounds, planted in center 1.25'. Seeded by hand. 
 
-- Data Collection & Sampling -
+- Data Collection & Sampling - Emergence, Stand count, Height, Flowering, Sex ratio, Seed hardening. TBD.
 
-- Project Maintenance -
+- Project Maintenance - Weeding/cultivation between rows.
 
 - Equipment needed - Moldboard plow, Harrow disk, Row marker, others - TBD.
 
@@ -61,19 +61,19 @@ To Do
 ### Land Preparation
 
 
-- Cultivation (mowing, moldboard plow, disc and level the field, form raised beds, drilling holes, etc.) -
+- Cultivation (mowing, moldboard plow, disc and level the field, form raised beds, drilling holes, etc.) - Moldboard plow, disc and level the field, form mounds. 
 
 - Row Length - 25 ft.
 
 - In-Row Spacing -  4-6 inches. 
 
-- Between-Row Spacing -
+- Between-Row Spacing - 3'
 
-- Field Buffers - 10 ft. 
+- Field Buffers - 60 ft. 
 
 - Plot size - 12 ft wide (4 rows) x 25 ft long (300 ft2) x 18 trts x 4 reps = 216 ft wide x 130 ft long.
 
-- Seeding? (Direct, Broadcast, Incorporated, Drill, Earthway, etc.) - direct. 
+- Seeding? (Direct, Broadcast, Incorporated, Drill, Earthway, etc.) - Direct seeding. 
 
 - Transplants? - No. 
 
@@ -81,7 +81,7 @@ To Do
 
 - Plastic Mulch? - NA.
 
-- Full image of field layout, design, and plot arrangement -
+- Full image of field layout, design, and plot arrangement - Maps, layout and desins can be found on TEAMS.
 
 - Date to complete land preparation - 4/30-5/3.
 
@@ -98,7 +98,7 @@ Fruit Crop
 
 - Drip Tape? (drip placement, emitter spacing, flow-rate GPM/100 ft., etc.) - NA.
 
-- Solid set? (overhead irrigation, microsprinkler) - Solid set - overhead.
+- Solid set? (overhead irrigation, microsprinkler) - Solid set, overhead.
 
 - Irrigation Timing (frequency and trigger) - As needed** [Once per week for first 2-3 weeks to germinate and establish**].
 
@@ -114,11 +114,17 @@ To Do
 
 - Label Name -
 
-- Analysis rates (NPK, etc.) -
+- Analysis rates (NPK, etc.) - 
 
-- Application rate per acre - 1.	0 lbs N/ac 2.	50 lbs N/ac 3.	100 lbs N/ac 4.	150 lbs N/ac 5.	200 lbs N/ac 6.	250 lbs N/ac.
+- Application rate per acre - 
+1.      0 lbs N/ac 
+2.	50 lbs N/ac 
+3.	100 lbs N/ac 
+4.	150 lbs N/ac 
+5.	200 lbs N/ac 
+6.	250 lbs N/ac.
 
-- Application method (banded on top of the bed, soil incorporation, etc.) - Pre-plant incorporated - except nitrogen. 
+- Application method (banded on top of the bed, soil incorporation, etc.) - Pre-plant incorporated, banded on top of the mound - except nitrogen. 
 
 - Application timing and frequency - TBD.
 
@@ -132,17 +138,19 @@ To Do
 ### Herbicide Application
 
 
-- Label Name -
+- Label Name - Dual Magnum.
 
-- Active ingredient(s) and concentration -
+- Active ingredient(s) and concentration - S-metolachlor.
 
-- Application rate per acre -
+- Resistance Management: Group 15 Herbicide. 
 
-- Application method (pre-plant broadcast incorporated, shank or drip applied, etc.) -
+- Application rate per acre - 
 
-- Application timing and frequency -
+- Application method (pre-plant broadcast incorporated, shank or drip applied, etc.) - Pre-planting.
 
-- Lab or field personnel - 
+- Application timing and frequency - Once, at pre-planting. 
+
+- Lab or field personnel - Daniel and Ajit. 
 
 _
 To Do
@@ -159,9 +167,9 @@ Found in the TREC network Unit drive > TREC Pesticide Use information > WPS info
 
 - Weeding - **TBD** PRE: Dual Magnum.** POST: cultivation or hooded applications.
 
-- Scouting -
+- Scouting - Weekly.
 
-- Sampling -
+- Sampling - 
 
 - Harvesting and Sampling -
 
