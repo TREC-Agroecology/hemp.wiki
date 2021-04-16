@@ -16,13 +16,14 @@
 
 - Projected Planting Date- May 1st, 2021 (5/1/2021). 
 
-- Crop(s)- Hemp: Essential oil - cv. Wife, CBD, Manitoba (45°N)
+- Crop(s)- Hemp: Essential oil - cv. Wife (CBD), CBG ICE (CBG), Maverick (Dual)
 
 - Irrigation - Drip-tape and possibly Solid set: over-head sprinklers.
 
-- Applications - 
+- Applications - Six (6) Nitrogen treatments, split between **four (4) applications.
 
-- Planting methods -
+- Planting methods - (Wife and CBG ICE) - 3' Mounds, planted in center 1.25'. Transplanted by hand.
+                   - (Maverick)- 3' Mounds, planted offset from center. Seeded by hand.
 
 - Data Collection & Sampling -
 
