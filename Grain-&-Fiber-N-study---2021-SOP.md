@@ -42,13 +42,13 @@ Plot size: L 25' x W 12'. (300 sqft).
 ### Land Request
 
 
-Preferred block- Block 1. 
+- Preferred block- Block 1. 
 
-Section- NW. 
+- Section- NW. 
 
-Area/Acres requested- Field size: L 260' x W 110'. (0.66 ac).
+- Area/Acres requested- Field size: L 260' x W 110'. (0.66 ac).
 
-Greenhouse - N/A. 
+- Greenhouse - N/A. 
 
 _
 To Do
@@ -61,29 +61,29 @@ To Do
 ### Land Preparation
 
 
-Cultivation (mowing, moldboard plow, disc and level the field, form raised beds, drilling holes, etc.) -
+- Cultivation (mowing, moldboard plow, disc and level the field, form raised beds, drilling holes, etc.) -
 
-Row Length - 25 ft.
+- Row Length - 25 ft.
 
-In-Row Spacing -  4-6 inches. 
+- In-Row Spacing -  4-6 inches. 
 
-Between-Row Spacing -
+- Between-Row Spacing -
 
-Field Buffers - 10 ft. 
+- Field Buffers - 10 ft. 
 
-Plot size - 12 ft wide (4 rows) x 25 ft long (300 ft2) x 18 trts x 4 reps = 216 ft wide x 130 ft long.
+- Plot size - 12 ft wide (4 rows) x 25 ft long (300 ft2) x 18 trts x 4 reps = 216 ft wide x 130 ft long.
 
-Seeding? (Direct, Broadcast, Incorporated, Drill, Earthway, etc.) - direct. 
+- Seeding? (Direct, Broadcast, Incorporated, Drill, Earthway, etc.) - direct. 
 
-Transplants? - No. 
+- Transplants? - No. 
 
-Support Structure (Rebar, String, etc.) - NA. 
+- Support Structure (Rebar, String, etc.) - NA. 
 
-Plastic Mulch? - NA.
+- Plastic Mulch? - NA.
 
-Full image of field layout, design, and plot arrangement -
+- Full image of field layout, design, and plot arrangement -
 
-Date to complete land preparation - 4/30-5/3.
+- Date to complete land preparation - 4/30-5/3.
 
 _
 To Do
@@ -96,13 +96,13 @@ Fruit Crop
 ### Irrigation
 
 
-Drip Tape? (drip placement, emitter spacing, flow-rate GPM/100 ft., etc.) - NA.
+- Drip Tape? (drip placement, emitter spacing, flow-rate GPM/100 ft., etc.) - NA.
 
-Solid set? (overhead irrigation, microsprinkler) - Solid set - overhead.
+- Solid set? (overhead irrigation, microsprinkler) - Solid set - overhead.
 
-Irrigation Timing (frequency and trigger) - As needed** [Once per week for first 2-3 weeks to germinate and establish**].
+- Irrigation Timing (frequency and trigger) - As needed** [Once per week for first 2-3 weeks to germinate and establish**].
 
-Irrigation Amount (per application) - 1 inch/ TBD.
+- Irrigation Amount (per application) - 1 inch/ TBD.
 
 _
 To Do
@@ -112,37 +112,37 @@ To Do
 ### Fertilizer Application
 
 
-Label Name -
+- Label Name -
 
-Analysis rates (NPK, etc.) -
+- Analysis rates (NPK, etc.) -
 
-Application rate per acre - 1.	0 lbs N/ac 2.	50 lbs N/ac 3.	100 lbs N/ac 4.	150 lbs N/ac 5.	200 lbs N/ac 6.	250 lbs N/ac.
+- Application rate per acre - 1.	0 lbs N/ac 2.	50 lbs N/ac 3.	100 lbs N/ac 4.	150 lbs N/ac 5.	200 lbs N/ac 6.	250 lbs N/ac.
 
-Application method (banded on top of the bed, soil incorporation, etc.) - Pre-plant incorporated - except nitrogen. 
+- Application method (banded on top of the bed, soil incorporation, etc.) - Pre-plant incorporated - except nitrogen. 
 
-Application timing and frequency - TBD.
+- Application timing and frequency - TBD.
 
-Lab or field personnel - Daniel and Ajit. 
+- Lab or field personnel - Daniel and Ajit. 
 
 _
 To Do
 - [ ] Fertilizer request form
 
 
-### Pesticide Application
+### Herbicide Application
 
 
-Label Name -
+- Label Name -
 
-Active ingredient(s) and concentration -
+- Active ingredient(s) and concentration -
 
-Application rate per acre -
+- Application rate per acre -
 
-Application method (pre-plant broadcast incorporated, shank or drip applied, etc.) -
+- Application method (pre-plant broadcast incorporated, shank or drip applied, etc.) -
 
-Application timing and frequency -
+- Application timing and frequency -
 
-Lab or field personnel - 
+- Lab or field personnel - 
 
 _
 To Do
@@ -155,17 +155,17 @@ Found in the TREC network Unit drive > TREC Pesticide Use information > WPS info
 ### Project Maintenance Events
 
 
-Research treatment application -
+- Research treatment application -
 
-Weeding - **TBD** PRE: Dual Magnum.** POST: cultivation or hooded applications.
+- Weeding - **TBD** PRE: Dual Magnum.** POST: cultivation or hooded applications.
 
-Scouting -
+- Scouting -
 
-Sampling -
+- Sampling -
 
-Harvesting and Sampling -
+- Harvesting and Sampling -
 
-Project removal-
+- Project removal-
 
 _
 To Do
@@ -175,8 +175,7 @@ To Do
 
 ### Data Collection & Sampling
 
-
-Database - TEAMS, GitHub. 
+- Database - TEAMS, GitHub. 
 
 Data type - 
 1. 	Rainfall, irrigation, temperature 
@@ -195,24 +194,24 @@ Data type -
 14. 	NO3- & NH4+, post-harvest, 0-6”, plot-level 
 15. 	SOM, post-harvest, 0-6”, plot-level.
 
-Data storage -
+- Data storage -
 
-Metadata -
+- Metadata -
 
-Data collection - 
+- Data collection - 
+                                                     
+-Protocols -
 
-Protocols -
+- Timing -
 
-Timing -
+- Logistics - 
 
-Logistics - 
-
-Sample processing and analysis - 
+- Sample processing and analysis - 
 
 
 ### Contingencies
 
 
-What important decisions are next to be made or remain a challenge?
+- What important decisions are next to be made or remain a challenge?
 
-What could possibly go wrong?
+- What could possibly go wrong?
