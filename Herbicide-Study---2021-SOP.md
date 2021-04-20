@@ -1,6 +1,6 @@
-### Project Objectives - To determine hemp's (Cannabis sativa) response to the applied herbicide.
+### Project Objectives - To determine hemp's (Cannabis sativa) response to the applied herbicide Quizalofop.
 
-- Project Description - Herbicide Study 
+- Project Description - Herbicide Study - Quizalofop: Magnitude of the Residue on HEMP.
 
 - Project Protocol - 1 variety x 2 reps. 50' buffer between.
 
