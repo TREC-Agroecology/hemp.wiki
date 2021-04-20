@@ -1,6 +1,6 @@
 ### Project Objectives - To evaluate hemp (Cannabis sativa) varieties by four (4) planting dates. 
 
-- Project Description - Early Planting Date Trial (4/26/2021) and (5/18/2021).
+- Project Description - Early Planting Date Trial (4/26/2021) and (5/18/2021). Late Planting Date Trial (7/../2021) and (8/../2021). 
 
 - Project Protocol - Two (2) Early and two (2) Late Planting Dates to be evaluated. 
 
@@ -11,7 +11,7 @@ Field size: L 75' x W 42'.
 
 Plot size: L 10' x W 6'. (60 sqft).
 
-*Total area: L 75' x W 84'. (0.14 ac).
+*Total area: L 75' x W 168'. (0.56 ac). 
 
 - Field Diagrams - Maps can be found on TEAMS. 
 
