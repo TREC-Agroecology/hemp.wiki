@@ -51,7 +51,7 @@ Plot size: L 25' x W 12'. (300 sqft).
 - Greenhouse - N/A. 
 
 
-To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
+To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/53)
 
 - [ ] Complete TREC Land Request
 
@@ -88,7 +88,7 @@ To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
 
 - Date to complete land preparation - 4/30-5/3.
 
-To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
+To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/53)
 
 - [ ] Complete TREC field preparation request
 
@@ -111,7 +111,7 @@ To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
 - Irrigation Amount (per application) - 1 inch/ TBD.
 
 
-To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
+To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/53)
 
 - [ ] Complete TREC fieldwork request for irrigation.
 
@@ -138,7 +138,7 @@ To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
 - Lab or field personnel - Daniel and Ajit. 
 
 
-To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
+To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/53)
 
 - [ ] Fertilizer request form
 
@@ -161,7 +161,7 @@ To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
 - Lab or field personnel - Daniel and Ajit. 
 
 
-To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
+To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/53)
 
 - [ ] Worker Protection Standard Training
 
@@ -186,7 +186,7 @@ Found in the TREC network Unit drive > TREC Pesticide Use information > WPS info
 
 - Project removal-
 
-To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
+To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/53)
 
 - [ ] Equipment Request
 
