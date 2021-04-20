@@ -42,7 +42,7 @@
 - Greenhouse - NA. 
 
 
-To Do:
+To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
 
 -[] Complete TREC Land Request
 
@@ -76,7 +76,7 @@ To Do:
 - Date to complete land preparation - 5/24/2021.
 
 
-To Do:
+To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
 
 -[] Complete TREC field preparation request
 
@@ -98,7 +98,7 @@ To Do:
 - Irrigation Amount (per application) - 1 inch. 
 
 
-To Do:
+To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
 
 -[] Complete TREC fieldwork request for irrigation.
 
@@ -165,7 +165,7 @@ To Do:  Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
 - Project removal -
 
 
-To Do - Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
+To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
 
 -[] Equipment Request -
 
