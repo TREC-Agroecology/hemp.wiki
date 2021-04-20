@@ -4,9 +4,9 @@
 
 - Project Protocol - 3 varieties x 6 rates x 4 reps. (18 trt).
 
-Plot size: L 25' x W 12'. (300 sqft).
-
 Field size: L 242' x W 160’. (0.89 ac).
+
+Plot size: L 25' x W 12'. (300 sqft).
 
 - Field Design - RCB with 4 reps. Blocked by replication.
 
