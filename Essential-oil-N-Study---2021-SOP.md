@@ -78,7 +78,7 @@ To Do:
 - Date to complete land preparation - 
 
 
-- To Do
+To Do:
 
 -[] Complete TREC field preparation request
 
@@ -100,7 +100,7 @@ To Do:
 - Irrigation Amount (per application) - 1 inch. 
 
 
-- To Do
+To Do:
 
 -[] Complete TREC field work request for irrigation.
 
@@ -120,9 +120,10 @@ To Do:
 - Lab or field personnel
 
 
-- To Do
+To Do:
 
 -[] Fertilizer request form
+
 
 ### Pesticide Application
 
@@ -139,7 +140,7 @@ To Do:
 - Lab or field personnel
 
 
-- To Do
+To Do:
 
 -[] Worker Protection Standard Training
 
@@ -148,6 +149,7 @@ To Do:
 -[] Found in the TREC network Unit drive > TREC Pesticide Use information > WPS information
 
 -[] Pesticide request form
+
 
 
 ### Project Maintenance Events
@@ -166,11 +168,12 @@ To Do:
 - Project removal-
 
 
-- To Do
+To Do:
 
 -[] Equipment Request
 
 -[] Complete TREC fieldwork request well ahead of maintenance events.
+
 
 ### Data Collection & Sampling
 
