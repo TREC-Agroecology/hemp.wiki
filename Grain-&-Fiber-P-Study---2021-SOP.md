@@ -44,7 +44,7 @@
 - Greenhouse - NA.
 
 
-To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
+To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/61)
 
 -[] Complete TREC Land Request
 
@@ -78,7 +78,7 @@ To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
 - Date to complete land preparation - 5/12/2021. 
 
 
-To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
+To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/61)
 
 -[] Complete TREC field preparation request
 
@@ -99,7 +99,7 @@ To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
 - Irrigation Amount (per application) - 1 inch. 
 
 
-To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
+To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/61)
 
 -[] Complete TREC fieldwork request for irrigation.
 
@@ -113,7 +113,7 @@ To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
 - Application timing and frequency - 
 - Lab or field personnel
 
-To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
+To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/61)
 
 -[] Fertilizer request form
 
@@ -146,7 +146,7 @@ Found in the TREC network Unit drive > TREC Pesticide Use information > WPS info
 - Harvesting and Sampling -
 - Project removal-
 
-To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
+To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/61)
 
 -[] Equipment Request
 
