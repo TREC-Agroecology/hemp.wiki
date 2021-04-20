@@ -8,25 +8,25 @@
 
 - Field Diagrams - Maps can be found on TEAMS.
 
-- Projected Start Date- 
+- Projected Start Date- May.
 
-- Projected End Date-
+- Projected End Date- September. 
 
 - Project Manager(s)- Ajit, Daniel. 
 
 - Projected Planting Date- 5/25/2021.
 
-- Crop(s)- Hemp: Grain & Fiber - cv.Carmagnola (Dual).
+- Crop(s)- Hemp: Grain & Fiber - cv. Carmagnola (Dual).
 
 - Irrigation - Solid set - overhead sprinklers.
 
-- Applications - TBD. 
+- Applications - Two (2) applications at an interval of 7(±1) days with the last application 15(±1) days before harvest.
 
 - Planting methods - Direct seeded into 3' Mounds, planted in center 1.25'.
 
-- Data Collection & Sampling - 
+- Data Collection & Sampling - Fiber Sampling. Data -TBD. 
 
-- Project Maintenance -
+- Project Maintenance - Application of herbicide between rows. Others - TBD. 
 
 - Equipment needed - Moldboard plow, Harrow disk, others - TBD.
 
@@ -177,7 +177,7 @@ To Do:  Update [check list](https://github.com/TREC-Agroecology/hemp/issues/76)
 
 - Sampling - tentative schedule found here: [Sampling efforts schedule](https://github.com/TREC-Agroecology/hemp/issues/75)
 
-- Harvesting and Sampling - 
+- Harvesting and Sampling - Fiber Sampling. 
 
 - Project removal -
 
@@ -199,7 +199,10 @@ To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/76)
 - Protocols -
 - Timing -
 - Logistics
-- Sample processing and analysis
+- Sample processing and analysis - 
+
+Fiber Sample:  At 15 (±1) days after the last application, harvest 12 hemp plants from separate areas of each plot. Begin with the untreated plot first, and then harvest the treated plot.  Each sample should be collected during a separate run through the entire plot.  The harvested plant should be left to dry in the plot to a moisture content of less than 15%.  Document the estimation of moisture content in the Field Data Book.  If necessary, the harvested plants may be moved to a protected area for drying.  Once the plants have sufficiently dried, then fiber samples may be collected.  Each sample should weigh a minimum of 2 lb (but preferably not more than 4 lb).  Select 12 plants and separate them into 3 groups of 4 plants each.  Divide each plant into 3 approximately equal lengths.  Take top portions from one group, middle portions from the second group, and bottom portions from the third group, to ensure that parts of all 12 plants are included in each sample.  
+
 - Protocols -
 - Timing -
 - Logistics -
