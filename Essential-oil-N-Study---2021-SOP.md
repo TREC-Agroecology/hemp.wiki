@@ -4,7 +4,9 @@
 
 - Project Protocol - 3 varieties x 6 rates x 4 reps. (18 trt).
 
-- Plot size: L 25' x W 12'. (300 sqft).
+Plot size: L 25' x W 12'. (300 sqft).
+
+Field size: L 242' x W 160’. (0.89 ac).
 
 - Field Design - RCB with 4 reps. Blocked by replication.
 
@@ -42,9 +44,9 @@
 
 - Section- Eastside.
 
-- Area/Acres requested- L 236' x W 156'. (0.85 ac).
+- Area/Acres requested- L 242' x W 160’. (0.89 ac).
 
-- Greenhouse - 
+- Greenhouse - Yes.
 
 
 To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/57)
