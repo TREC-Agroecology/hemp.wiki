@@ -57,25 +57,25 @@ To Do:
 
 - Cultivation (mowing, moldboard plow, disc and level the field, form raised beds, drilling holes, etc.) -
 
-- Row Length -
+- Row Length - 25'.
 
-- In-Row Spacing
+- In-Row Spacing - 
 
-- Between-Row Spacing -
+- Between-Row Spacing - 3'.
 
-- Field Buffers -
+- Field Buffers - 40-60'.
 
-- Seeding? (Direct, Broadcast, Incorporated, Drill, Earthway, etc.) -
+- Seeding? (Direct, Broadcast, Incorporated, Drill, Earthway, etc.) - Direct.
 
-- Transplants? -
+- Transplants? - NA.
 
-- Support Structure (Rebar, String, etc.) -
+- Support Structure (Rebar, String, etc.) - NA. 
 
-- Plastic Mulch? -
+- Plastic Mulch? - NA.
 
-- Full image of field layout, design, and plot arrangement -
+- Full image of field layout, design, and plot arrangement - Layouts and designs can be found on TEAMS.
 
-- Date to complete land preparation -
+- Date to complete land preparation - 5/12/2021. 
 
 
 To Do:
@@ -90,27 +90,27 @@ To Do:
 
 ### Irrigation
 
-- Drip Tape? (drip placement, emitter spacing, flow-rate GPM/100 ft., etc.) -
+- Drip Tape? (drip placement, emitter spacing, flow-rate GPM/100 ft., etc.) - NA.
 
-- Solid set? (overhead irrigation, microsprinkler) -
+- Solid set? (overhead irrigation, microsprinkler) - Solid set - overhead.
 
-- Irrigation Timing (frequency and trigger) -
+- Irrigation Timing (frequency and trigger) - As needed** [Once per week for first 2-3 weeks to germinate and establish**].
 
-- Irrigation Amount (per application) -
+- Irrigation Amount (per application) - 1 inch. 
 
 
 To Do:
 
--[] Complete TREC field work request for irrigation.
+-[] Complete TREC fieldwork request for irrigation.
 
 
 ### Fertilizer Application
 
 - Label Name -
 - Analysis rates (NPK, etc.) -
-- Application rate per acre -
-- Application method (banded on top of the bed, soil incorporation, etc.) -
-- Application timing and frequency -
+- Application rate per acre - 1. 0 lbs P/ac 2.	30 lbs P/ac 3.	60 lbs P/ac 4.	90 lbs P/ac 5.	120 lbs P/ac.
+- Application method (banded on top of the bed, soil incorporation, etc.) - Pre-plant incorporated - except phosphorus**?. 
+- Application timing and frequency - 
 - Lab or field personnel
 
 To Do:
@@ -120,12 +120,12 @@ To Do:
 
 ### Pesticide Application
 
-- Label Name -
-- Active ingredient(s) and concentration -
-- Application rate per acre -
-- Application method (pre-plant broadcast incorporated, shank or drip applied, etc.) -
-- Application timing and frequency -
-- Lab or field personnel
+- Label Name - NA.
+- Active ingredient(s) and concentration - NA.
+- Application rate per acre - NA.
+- Application method (pre-plant broadcast incorporated, shank or drip applied, etc.) - NA.
+- Application timing and frequency - NA.
+- Lab or field personnel- NA.
 
 To Do:
 
@@ -155,8 +155,10 @@ To Do:
 
 ### Data Collection & Sampling
 
-- Database -
-- Data type -
+- Database - TEAMS, GitHub. 
+
+- Data type - 
+
 - Data storage -
 - Metadata -
 - Data collection
@@ -171,4 +173,5 @@ To Do:
 ### Contingencies
 
 - What important decisions are next to be made or remain a challenge?
+
 - What could possibly go wrong?
