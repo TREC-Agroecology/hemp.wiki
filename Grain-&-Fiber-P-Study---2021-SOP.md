@@ -44,13 +44,13 @@
 - Greenhouse -
 
 
-To Do -
+To Do:
 
-- Complete TREC Land Request
+-[] Complete TREC Land Request
 
-- Complete TREC Greenhouse Request
+-[] Complete TREC Greenhouse Request
 
-- Request faculty sponsor to complete UFarm request.
+-[] Request faculty sponsor to complete UFarm request.
 
 
 ### Land Preparation
@@ -78,15 +78,15 @@ To Do -
 - Date to complete land preparation -
 
 
-To Do -
+To Do:
 
-- Complete TREC field preparation request
+-[] Complete TREC field preparation request
 
-- Row Crop
+-[] Row Crop
 
-- Plastic Culture
+-[] Plastic Culture
 
-- Fruit Crop
+-[] Fruit Crop
 
 ### Irrigation
 
@@ -99,9 +99,9 @@ To Do -
 - Irrigation Amount (per application) -
 
 
-To Do - 
+To Do:
 
-- Complete TREC field work request for irrigation.
+-[] Complete TREC field work request for irrigation.
 
 
 ### Fertilizer Application
@@ -113,8 +113,10 @@ To Do -
 - Application timing and frequency -
 - Lab or field personnel
 
-To Do
-- Fertilizer request form
+To Do:
+
+-[] Fertilizer request form
+
 
 ### Pesticide Application
 
@@ -125,11 +127,15 @@ To Do
 - Application timing and frequency -
 - Lab or field personnel
 
-To Do
-- Worker Protection Standard Training
-- Review "Training Workers and Handlers under the 2016 Revision Requirements" by Frederick M. Fishel.
-- Found in the TREC network Unit drive > TREC Pesticide Use information > WPS information
+To Do:
+
+-[] Worker Protection Standard Training
+
+Review "Training Workers and Handlers under the 2016 Revision Requirements" by Frederick M. Fishel.
+Found in the TREC network Unit drive > TREC Pesticide Use information > WPS information
+
 - Pesticide request form
+
 
 ### Project Maintenance Events
 
@@ -140,9 +146,12 @@ To Do
 - Harvesting and Sampling -
 - Project removal-
 
-To Do
-- Equipment Request
-- Complete TREC field work request well ahead of maintenance events.
+To Do:
+
+-[] Equipment Request
+
+-[] Complete TREC field work request well ahead of maintenance events.
+
 
 ### Data Collection & Sampling
 
