@@ -4,6 +4,8 @@
 
 - Project Protocol - 1 variety x 2 reps. 50' buffer between.
 
+- Plot size: L 22.5' x W 22.5'. (500 sqft).
+
 - Field Diagrams - Maps can be found on TEAMS.
 
 - Projected Start Date- 
