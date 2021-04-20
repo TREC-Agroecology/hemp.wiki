@@ -42,7 +42,7 @@
 - Greenhouse - NA. 
 
 
-To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
+To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/76)
 
 -[] Complete TREC Land Request
 
@@ -76,7 +76,7 @@ To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
 - Date to complete land preparation - 5/24/2021.
 
 
-To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
+To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/76)
 
 -[] Complete TREC field preparation request
 
@@ -118,7 +118,7 @@ To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
 - Lab or field personnel - Ajit and Daniel. 
 
 
-To Do:  Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
+To Do:  Update [check list](https://github.com/TREC-Agroecology/hemp/issues/76)
 
 -[] Fertilizer request form
 
@@ -139,7 +139,7 @@ To Do:  Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
 - Lab or field personnel - NA.
 
 
-To Do:  Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
+To Do:  Update [check list](https://github.com/TREC-Agroecology/hemp/issues/76)
 
 -[] Worker Protection Standard Training -
 
@@ -165,7 +165,7 @@ To Do:  Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
 - Project removal -
 
 
-To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
+To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/76)
 
 -[] Equipment Request -
 
