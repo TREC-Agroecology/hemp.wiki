@@ -125,6 +125,21 @@ To Do:  Update [check list](https://github.com/TREC-Agroecology/hemp/issues/76)
 -[] Fertilizer request form
 
 
+### Herbicide Application
+
+- Label Name - Quizalofop.
+
+- Active ingredient(s) and concentration - 
+
+- Application rate per acre - 0.0825 lb ai/acre.
+
+- Application method (foliar spray, pre-plant broadcast incorporated, shank or drip applied, etc.) - foliar spray.
+
+- Application timing and frequency - Two (2) applications at an interval of 7(±1) days with the last application 15(±1) days before harvest.
+
+- Lab or field personnel - Daniel, Ajit, TBD. 
+
+
 
 ### Pesticide Application
 
