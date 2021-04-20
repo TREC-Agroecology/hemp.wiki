@@ -1,47 +1,47 @@
-### Project Objectives -
+### Project Objectives - To determine EO hemp (Cannabis sativa) response to applied phosphorus.
 
-- Project Description -
+- Project Description - Grain & Fiber P Study
 
-- Project Protocol -
+- Project Protocol - 1 variety x 5 rates x 4 reps. (20 trt).
 
-- Field Design -
+- Field Design - RCB with 4 reps. Blocked by replication.
 
-- Field Diagrams -
+- Field Diagrams - Maps can be found on TEAMS.
 
-- Projected Start Date-
+- Projected Start Date- Mid-May.   – 5/13-14.
 
-- Projected End Date-
+- Projected End Date- September/October.
 
-- Project Manager(s)-
+- Project Manager(s)- Ajit, Daniel.
 
-- Projected Planting Date-
+- Projected Planting Date- May 13-14th, 2021 (5/13/2021).
+ 
+- Crop(s)-  Hemp: Grain & Fiber - cv.Carmagnola (Dual).
 
-- Crop(s)-
+- Irrigation - Drip-tape and possibly Solid set: over-head sprinklers.
 
-- Irrigation -
+- Applications - Five (5) Phosphorus treatments, split between **four (4) applications.
 
-- Applications -
+- Planting methods - Direct seeded into 3' Mounds, planted in center 1.25'.
 
-- Planting methods -
-
-- Data Collection & Sampling -
+- Data Collection & Sampling - 
 
 - Project Maintenance -
 
-- Equipment needed -
+- Equipment needed - Moldboard plow, Harrow disk, others - TBD.
 
-- Field crew assistance -
+- Field crew assistance - Yes. For irrigation and land preparation.
 
 
 ### Land Request
 
-- Preferred block-
+- Preferred block- Block 1. 
 
-- Section-
+- Section- NW corner. 
 
-- Area/Acres requested-
+- Area/Acres requested- L 118' x W 84'. (0.23 ac).
 
-- Greenhouse -
+- Greenhouse - NA.
 
 
 To Do:
