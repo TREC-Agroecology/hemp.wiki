@@ -50,10 +50,13 @@ Plot size: L 25' x W 12'. (300 sqft).
 
 - Greenhouse - N/A. 
 
-_
-To Do
+
+To Do:
+
 - [ ] Complete TREC Land Request
+
 - [ ] Complete TREC Greenhouse Request
+
 - [ ] Request faculty sponsor to complete UFarm request.
 
 
@@ -85,12 +88,15 @@ To Do
 
 - Date to complete land preparation - 4/30-5/3.
 
-_
-To Do
+To Do:
+
 - [ ] Complete TREC field preparation request
-Row Crop
-Plastic Culture
-Fruit Crop
+
+- [ ] Row Crop
+
+- [ ] Plastic Culture
+
+- [ ] Fruit Crop
 
 
 ### Irrigation
@@ -104,8 +110,9 @@ Fruit Crop
 
 - Irrigation Amount (per application) - 1 inch/ TBD.
 
-_
-To Do
+
+To Do:
+
 - [ ] Complete TREC fieldwork request for irrigation.
 
 
@@ -130,8 +137,9 @@ To Do
 
 - Lab or field personnel - Daniel and Ajit. 
 
-_
-To Do
+
+To Do:
+
 - [ ] Fertilizer request form
 
 
@@ -152,11 +160,14 @@ To Do
 
 - Lab or field personnel - Daniel and Ajit. 
 
-_
-To Do
+
+To Do:
+
 - [ ] Worker Protection Standard Training
+
 Review "Training Workers and Handlers under the 2016 Revision Requirements" by Frederick M. Fishel.
 Found in the TREC network Unit drive > TREC Pesticide Use information > WPS information
+
 - [ ] Pesticide request form
 
 
@@ -175,9 +186,10 @@ Found in the TREC network Unit drive > TREC Pesticide Use information > WPS info
 
 - Project removal-
 
-_
-To Do
+To Do:
+
 - [ ] Equipment Request
+
 - [ ] Complete TREC fieldwork request well ahead of maintenance events.
 
 
