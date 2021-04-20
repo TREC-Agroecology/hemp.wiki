@@ -200,4 +200,4 @@ To Do - Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
 
 - What important decisions are next to be made or remain a challenge?
 
-- What could possibly go wrong?
+- What could possibly go wrong? - Equipment breakdowns, weather patterns, field prep delays, materials needed not succured. 
