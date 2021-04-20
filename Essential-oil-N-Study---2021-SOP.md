@@ -46,8 +46,11 @@
 
 
 - To Do
+
 -[] Complete TREC Land Request
+
 -[] Complete TREC Greenhouse Request
+
 -[] Request faculty sponsor to complete UFarm request.
 
 ### Land Preparation
@@ -76,10 +79,15 @@
 
 
 - To Do
+
 -[] Complete TREC field preparation request
+
 -[] Row Crop
+
 -[] Plastic Culture
+
 -[] Fruit Crop
+
 
 ### Irrigation
 
@@ -93,6 +101,7 @@
 
 
 - To Do
+
 -[] Complete TREC field work request for irrigation.
 
 
@@ -112,6 +121,7 @@
 
 
 - To Do
+
 -[] Fertilizer request form
 
 ### Pesticide Application
@@ -130,6 +140,7 @@
 
 
 - To Do
+
 -[] Worker Protection Standard Training
 
 -[] Review "Training Workers and Handlers under the 2016 Revision Requirements" by Frederick M. Fishel.
@@ -156,7 +167,9 @@
 
 
 - To Do
+
 -[] Equipment Request
+
 -[] Complete TREC fieldwork request well ahead of maintenance events.
 
 ### Data Collection & Sampling
