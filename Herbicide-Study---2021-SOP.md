@@ -1,150 +1,180 @@
-### Project Objectives -
+### Project Objectives - To determine hemp's (Cannabis sativa) response to the applied herbicide.
 
-- Project Description - 
+- Project Description - Herbicide Study 
 
 - Project Protocol - 1 variety x 2 reps. 50' buffer between.
 
 - Field Diagrams - Maps can be found on TEAMS.
 
-- Projected Start Date-
+- Projected Start Date- 
 
 - Projected End Date-
 
-- Project Manager(s)-
+- Project Manager(s)- Ajit, Daniel. 
 
-- Projected Planting Date-
+- Projected Planting Date- 5/25/2021.
 
-- Crop(s)-
+- Crop(s)- Hemp: Grain & Fiber - cv.Carmagnola (Dual).
 
-- Irrigation -
+- Irrigation - Solid set - overhead sprinklers.
 
-- Applications -
+- Applications - TBD. 
 
-- Planting methods -
+- Planting methods - Direct seeded into 3' Mounds, planted in center 1.25'.
 
-- Data Collection & Sampling -
+- Data Collection & Sampling - 
 
 - Project Maintenance -
 
-- Equipment needed -
+- Equipment needed - Moldboard plow, Harrow disk, others - TBD.
 
-- Field crew assistance -
+- Field crew assistance - Yes. For irrigation and land preparation.
 
 
 ### Land Request
 
-- Preferred block-
+- Preferred block- Block 1. 
 
-- Section-
+- Section- NE Corner. 
 
-- Area/Acres requested-
+- Area/Acres requested- L 25' x W 100'. (0.06 ac).
 
-- Greenhouse -
+- Greenhouse - NA. 
 
 
-To Do -
+To Do:
 
-- Complete TREC Land Request
+-[] Complete TREC Land Request
 
-- Complete TREC Greenhouse Request
+-[] Complete TREC Greenhouse Request
 
-- Request faculty sponsor to complete UFarm request.
+-[] Request faculty sponsor to complete UFarm request.
 
 
 ### Land Preparation
 
 - Cultivation (mowing, moldboard plow, disc and level the field, form raised beds, drilling holes, etc.) -
 
-- Row Length -
+- Row Length - 25'.
 
-- In-Row Spacing
+- In-Row Spacing - 
 
-- Between-Row Spacing -
+- Between-Row Spacing - 3'.
 
-- Field Buffers -
+- Field Buffers - 40-50'. 
 
-- Seeding? (Direct, Broadcast, Incorporated, Drill, Earthway, etc.) -
+- Seeding? (Direct, Broadcast, Incorporated, Drill, Earthway, etc.) - Direct.
 
-- Transplants? -
+- Transplants? - NA.
 
-- Support Structure (Rebar, String, etc.) -
+- Support Structure (Rebar, String, etc.) - NA.
 
-- Plastic Mulch? -
+- Plastic Mulch? - NA. 
 
-- Full image of field layout, design, and plot arrangement -
+- Full image of field layout, design, and plot arrangement - Layouts and designs can be found on TEAMS.
 
-- Date to complete land preparation -
+- Date to complete land preparation - 5/24/2021.
 
 
-To Do -
+To Do:
 
-- Complete TREC field preparation request
+-[] Complete TREC field preparation request
 
-- Row Crop
+-[] Row Crop
 
-- Plastic Culture
+-[] Plastic Culture
 
-- Fruit Crop
+-[] Fruit Crop
+
 
 ### Irrigation
 
-- Drip Tape? (drip placement, emitter spacing, flow-rate GPM/100 ft., etc.) -
+- Drip Tape? (drip placement, emitter spacing, flow-rate GPM/100 ft., etc.) - NA. 
 
-- Solid set? (overhead irrigation, microsprinkler) -
+- Solid set? (overhead irrigation, microsprinkler) - Solid set - overhead.
 
-- Irrigation Timing (frequency and trigger) -
+- Irrigation Timing (frequency and trigger) - As needed** [Once per week for first 2-3 weeks to germinate and establish**].
 
-- Irrigation Amount (per application) -
+- Irrigation Amount (per application) - 1 inch. 
 
 
-To Do - 
+To Do:
 
-- Complete TREC field work request for irrigation.
+-[] Complete TREC fieldwork request for irrigation.
 
 
 ### Fertilizer Application
 
-- Label Name -
-- Analysis rates (NPK, etc.) -
-- Application rate per acre -
-- Application method (banded on top of the bed, soil incorporation, etc.) -
-- Application timing and frequency -
-- Lab or field personnel
+- Label Name - SUPER FRUITER. 
 
-To Do
-- Fertilizer request form
+- Analysis rates (NPK, etc.) -
+
+- Application rate per acre - 
+
+- Application method (banded on top of the bed, soil incorporation, etc.) - Soil incorporation for the first application, banded on top of the mounds. 
+
+- Application timing and frequency - Once, pre-planting. 
+
+- Lab or field personnel - Ajit and Daniel. 
+
+
+To Do:  Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
+
+-[] Fertilizer request form
+
+
 
 ### Pesticide Application
 
-- Label Name -
-- Active ingredient(s) and concentration -
-- Application rate per acre -
-- Application method (pre-plant broadcast incorporated, shank or drip applied, etc.) -
-- Application timing and frequency -
-- Lab or field personnel
+- Label Name - NA.
 
-To Do
-- Worker Protection Standard Training
-- Review "Training Workers and Handlers under the 2016 Revision Requirements" by Frederick M. Fishel.
-- Found in the TREC network Unit drive > TREC Pesticide Use information > WPS information
-- Pesticide request form
+- Active ingredient(s) and concentration - NA.
+
+- Application rate per acre - NA.
+
+- Application method (pre-plant broadcast incorporated, shank or drip applied, etc.) - NA.
+
+- Application timing and frequency - NA.
+
+- Lab or field personnel - NA.
+
+
+To Do:  Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
+
+-[] Worker Protection Standard Training -
+
+-[] Review "Training Workers and Handlers under the 2016 Revision Requirements" by Frederick M. Fishel.
+
+-[] Found in the TREC network Unit drive > TREC Pesticide Use information > WPS information
+
+-[] Pesticide request form
+
 
 ### Project Maintenance Events
 
-- Research treatment application -
-- Weeding -
-- Scouting -
-- Sampling -
-- Harvesting and Sampling -
-- Project removal-
+- Research treatment application - 
 
-To Do
-- Equipment Request
-- Complete TREC field work request well ahead of maintenance events.
+- Weeding - Hand cultivation. 
+
+- Scouting - Weekly for volunteers outside of plots. 
+
+- Sampling - tentative schedule found here: [Sampling efforts schedule](https://github.com/TREC-Agroecology/hemp/issues/75)
+
+- Harvesting and Sampling - 
+
+- Project removal -
+
+
+To Do - Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
+
+-[] Equipment Request -
+
+-[] Complete TREC fieldwork request well ahead of maintenance events.
+
 
 ### Data Collection & Sampling
 
-- Database -
+- Database - TEAMS, GitHub. 
 - Data type -
 - Data storage -
 - Metadata -
@@ -160,4 +190,5 @@ To Do
 ### Contingencies
 
 - What important decisions are next to be made or remain a challenge?
+
 - What could possibly go wrong?
