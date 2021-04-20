@@ -38,14 +38,14 @@
 
 - Preferred block- Block 10. 
 
-- Section- East side.
+- Section- Eastside.
 
 - Area/Acres requested- L 236' x W 156'. (0.85 ac).
 
 - Greenhouse - 
 
 
-To Do:
+To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
 
 -[] Complete TREC Land Request
 
@@ -78,7 +78,7 @@ To Do:
 - Date to complete land preparation - 
 
 
-To Do:
+To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
 
 -[] Complete TREC field preparation request
 
@@ -100,9 +100,9 @@ To Do:
 - Irrigation Amount (per application) - 1 inch. 
 
 
-To Do:
+To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
 
--[] Complete TREC field work request for irrigation.
+-[] Complete TREC fieldwork request for irrigation.
 
 
 ### Fertilizer Application
@@ -120,7 +120,7 @@ To Do:
 - Lab or field personnel
 
 
-To Do:
+To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
 
 -[] Fertilizer request form
 
@@ -140,7 +140,7 @@ To Do:
 - Lab or field personnel
 
 
-To Do:
+To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
 
 -[] Worker Protection Standard Training
 
@@ -168,7 +168,7 @@ To Do:
 - Project removal-
 
 
-To Do:
+To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
 
 -[] Equipment Request
 
