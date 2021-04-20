@@ -15,13 +15,13 @@ Plot size: L 10' x W 6'. (60 sqft).
 
 - Field Diagrams - Maps can be found on TEAMS. 
 
-- Projected Start Date- Mid-April, Early-May.
+- Projected Start Date- Mid-April, Early-May. Mid-July, Early-August. 
 
 - Projected End Date- September/October.
 
 - Project Manager(s)- Daniel, Ajit.
 
-- Projected Planting Date- April 26, 2021 (4/26/2021) and May 18, 2021 (5/18/2021).
+- Projected Planting Date- April 26, 2021 (4/26/2021) and May 18, 2021 (5/18/2021). (7/../2021) and (8/../2021). 
 
 - Crop(s)- Hemp (Cannabis sativa) Grain and Fiber. (Codimnono. Eletta. Elite-SE. Carmagnola. SS-Beta. X-59). 
 
