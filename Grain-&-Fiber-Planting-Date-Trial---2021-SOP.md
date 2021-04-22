@@ -66,9 +66,13 @@ Plot size: L 10' x W 6'. (60 sqft).
 
 - Row Length - 75'
 
+- Plot width - 6'.
+
+- Plot length - 10'. 
+
 - In-Row Spacing - TBD. 
 
-- Between-Row Spacing - 3'
+- Between-Row Spacing - 3'.(36").
 
 - Field Buffers - 30-40'
 
