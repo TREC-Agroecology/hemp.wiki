@@ -127,6 +127,23 @@ Plot size: L 10' x W 6'. (60 sqft).
 -[] Fertilizer request form
 
 
+### Herbicide Application
+
+- Label Name - Dual Magnum.
+
+- Active ingredient(s) and concentration - S-metolachlor.
+
+- Resistance Management: Group 15 Herbicide. 
+
+- Application rate per acre - 
+
+- Application method (pre-plant broadcast incorporated, shank or drip applied, etc.) - Pre-planting.
+
+- Application timing and frequency - Once, at pre-planting. 
+
+- Lab or field personnel - Daniel and Ajit. 
+
+
 ### Pesticide Application
 
 - Label Name - NA.
