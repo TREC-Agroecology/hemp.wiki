@@ -64,7 +64,9 @@ Plot size: L 10' x W 6'. (60 sqft).
 
 - Cultivation (mowing, moldboard plow, disc and level the field, form raised beds, drilling holes, etc.) - Moldboard plow, disc and level the field, form mounds.
 
-- Row Length - 75'
+- Field Length - 75'
+
+- Field width - 42'. 
 
 - Plot width - 6'.
 
