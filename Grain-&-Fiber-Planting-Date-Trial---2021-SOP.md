@@ -25,6 +25,8 @@ Plot size: L 10' x W 6'. (60 sqft).
 
 - Crop(s)- Hemp (Cannabis sativa) Grain and Fiber. (Codimnono. Eletta. Elite-SE. Carmagnola. SS-Beta. X-59). 
 
+ - Seeding rate: 200,000 live seeds/ac. 
+
 - Irrigation - Solid set: over-head sprinklers.
 
 - Applications - Pre planting P and K. During trial N. 
