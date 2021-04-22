@@ -66,7 +66,7 @@ Plot size: L 10' x W 6'. (60 sqft).
 
 - Row Length - 75'
 
-- In-Row Spacing - 
+- In-Row Spacing - TBD. 
 
 - Between-Row Spacing - 3'
 
@@ -196,15 +196,15 @@ To Do - Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
 
 - Database - TEAMS, GitHub. 
 
-- Data type -
+- Data type - Paper, Digital. 
 
-- Data storage - 
+- Data storage - Paper, Excel. TEAMS, GitHub. 
 
-- Metadata -
+- Metadata - TEAMS, GitHub. 
 
-- Data collection -
+- Data collection - Weekly. Tentative schedule found here: [Sampling efforts schedule](https://github.com/TREC-Agroecology/hemp/issues/75)
 
-- Protocols -
+- Protocols - Located on TEAMS. 
 
 - Timing -
 
@@ -215,6 +215,6 @@ To Do - Update [check list](https://github.com/TREC-Agroecology/hemp/issues/59)
 
 ### Contingencies
 
-- What important decisions are next to be made or remain a challenge?
+- What important decisions are next to be made or remain a challenge? - How/when to apply a pre-emergent herbicide. 
 
-- What could possibly go wrong? - Equipment breakdowns, weather patterns, field prep delays, materials needed not succured. 
+- What could possibly go wrong? - Equipment breakdowns, weather patterns, field prep delays, materials needed to be secured (seeds and fertilizer). 
