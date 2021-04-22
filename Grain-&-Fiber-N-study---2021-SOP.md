@@ -145,7 +145,6 @@ To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/53)
 
 ### Herbicide Application
 
-
 - Label Name - Dual Magnum.
 
 - Active ingredient(s) and concentration - S-metolachlor.
