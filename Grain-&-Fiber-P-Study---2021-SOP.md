@@ -110,9 +110,21 @@ To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/61)
 
 ### Fertilizer Application
 
-- Label Name -
-- Analysis rates (NPK, etc.) -
-- Application rate per acre - 1. 0 lbs P/ac 2.	30 lbs P/ac 3.	60 lbs P/ac 4.	90 lbs P/ac 5.	120 lbs P/ac.
+- Label Name - Urea (N), Triple Super Phosphate (P), Sulfate of Potash (K)
+
+- Analysis rates (NPK, etc.) - 46-0-0 (N), 0-46-0 (P), 0-0-50 (K)
+
+- Application rate per acre - 
+   Urea
+1.      200 lbs/ac
+   TSP
+1.      0 lbs P2O5/ac
+2.      30 lbs P2O5/ac
+3.      60 lbs P2O5/ac
+4.      90 lbs P2O5/ac
+5.      120 lbs P2O5/ac
+   SOP
+1.      300 lbs K2O/ac
 - Application method (banded on top of the bed, soil incorporation, etc.) - Pre-plant incorporated - except phosphorus**?. 
 - Application timing and frequency - 
 - Lab or field personnel
