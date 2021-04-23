@@ -23,7 +23,7 @@ Plot size: L 10' x W 6'. (60 sqft).
 
 - Projected Planting Date- April 26, 2021 (4/26/2021) and May 18, 2021 (5/18/2021). (7/../2021) and (8/../2021). 
 
-- Crop(s)- Hemp (Cannabis sativa) Grain and Fiber. (Codimnono. Eletta. Elite-SE. Carmagnola. SS-Beta. X-59). 
+- Crop(s)- Hemp (Cannabis sativa) Grain and Fiber. (Codimnono. Eletta. NWG 2730. Carmagnola. SS-Beta. X-59). 
 
  - Seeding rate: 200,000 live seeds/ac. 
 
