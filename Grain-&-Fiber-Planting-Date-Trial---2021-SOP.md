@@ -139,7 +139,7 @@ Plot size: L 10' x W 6'. (60 sqft).
 
 - Label Name - Dual Magnum.
 
-- Active ingredient(s) and concentration - S-metolachlor.
+- Active ingredient(s) and concentration - S-metolachlor,  benoxacor.
 
 - Resistance Management: Group 15 Herbicide. 
 
