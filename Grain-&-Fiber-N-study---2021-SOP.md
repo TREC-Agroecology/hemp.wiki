@@ -152,7 +152,7 @@ To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/53)
 
 - Label Name - Dual Magnum.
 
-- Active ingredient(s) and concentration - S-metolachlor.
+- Active ingredient(s) and concentration - S-metolachlor,  benoxacor.
 
 - Resistance Management: Group 15 Herbicide. 
 
