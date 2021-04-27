@@ -139,20 +139,38 @@ To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/57)
 
 -[] Fertilizer request form
 
+### Herbicide Application
+
+- Label Name - Dual Magnum.
+
+- Active ingredient(s) and concentration - S-metolachlor,  benoxacor.
+
+- Resistance Management: Group 15 Herbicide. 
+
+- Restricted Entry Interval (REI): 12 hours.
+
+- Application rate per acre - 1 pint.
+
+- Application method (pre-plant broadcast incorporated, shank or drip applied, etc.) - pre-planting, sprayer.
+
+- Application timing and frequency - Once at pre-planting. 
+
+- Lab or field personnel - Daniel, Ajit, Jacob.
+
 
 ### Pesticide Application
 
-- Label Name -
+- Label Name - NA.
 
-- Active ingredient(s) and concentration -
+- Active ingredient(s) and concentration - NA.
 
-- Application rate per acre -
+- Application rate per acre -  NA.
 
-- Application method (pre-plant broadcast incorporated, shank or drip applied, etc.) -
+- Application method (pre-plant broadcast incorporated, shank or drip applied, etc.) -  NA.
 
-- Application timing and frequency -
+- Application timing and frequency -  NA.
 
-- Lab or field personnel
+- Lab or field personnel -  NA.
 
 
 To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/57)
