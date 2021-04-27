@@ -156,13 +156,15 @@ To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/53)
 
 - Resistance Management: Group 15 Herbicide. 
 
-- Application rate per acre - 
+- Restricted Entry Interval (REI): 12 hours.
 
-- Application method (pre-plant broadcast incorporated, shank or drip applied, etc.) - Pre-planting.
+- Application rate per acre - 1 pint.
 
-- Application timing and frequency - Once, at pre-planting. 
+- Application method (pre-plant broadcast incorporated, shank or drip applied, etc.) - Post-planting, sprayer.
 
-- Lab or field personnel - Daniel and Ajit. 
+- Application timing and frequency - Once at post-planting. 
+
+- Lab or field personnel - Daniel, Ajit, Jacob.
 
 
 To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/53)
