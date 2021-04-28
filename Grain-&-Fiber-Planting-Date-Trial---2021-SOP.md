@@ -21,9 +21,9 @@ Plot size: L 10' x W 6'. (60 sqft).
 
 - Project Manager(s)- Daniel, Ajit.
 
-- Projected Planting Date- April 26, 2021 (4/26/2021) and May 18, 2021 (5/18/2021). (7/../2021) and (8/../2021). 
+- Projected Planting Date- April 26, 2021 (4/27/2021) and May 18, 2021 (5/18/2021). (7/../2021) and (8/../2021). 
 
-- Crop(s)- Hemp (Cannabis sativa) Grain and Fiber. (Codimnono. Eletta. NWG 2730. Carmagnola. SS-Beta. X-59). 
+- Crop(s)- Hemp (Cannabis sativa) Grain and Fiber. (Codimnono. Eletta. NWG 2730. Abound. SS-Beta. X-59). 
 
  - Seeding rate: 200,000 live seeds/ac. 
 
@@ -64,7 +64,7 @@ Plot size: L 10' x W 6'. (60 sqft).
 
 ### Land Preparation
 
-- Cultivation (mowing, moldboard plow, disc and level the field, form raised beds, drilling holes, etc.) - Moldboard plow, disc and level the field, form mounds.
+- Cultivation (mowing, moldboard plow, disc and level the field, form raised beds, drilling holes, etc.) - Moldboard plow, disc, and level the field, form mounds, bed press and cut seed furrows.
 
 - Field Length - 75'
 
@@ -143,7 +143,7 @@ Plot size: L 10' x W 6'. (60 sqft).
 
 - Resistance Management: Group 15 Herbicide. 
 
-- Restricted Entry Interval (REI): 12 hours.
+- Restricted Entry Interval (REI): 24 hours.
 
 - Application rate per acre - 1 pint.
 
