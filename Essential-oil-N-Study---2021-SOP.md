@@ -18,7 +18,7 @@ Plot size: L 25' x W 12'. (300 sqft).
 
 - Project Manager(s)- Daniel, Ajit.
 
-- Projected Planting Date- May 1st, 2021 (5/1/2021). 
+- Projected Planting Date- May 6st, 2021 (5/6/2021). 
 
 - Crop(s)- Hemp: Essential oil - cv. Wife (CBD), CBG ICE (CBG), Maverick (Dual)
 
@@ -33,7 +33,7 @@ Plot size: L 25' x W 12'. (300 sqft).
 
 - Project Maintenance -
 
-- Equipment needed - Moldboard plow, Harrow disk, others - TBD.
+- Equipment needed - Moldboard plow, Harrow disk, raised bed shaper, roto-tiller, herbicide wagon, others - TBD.
 
 - Field crew assistance - Yes. For irrigation and land preparation.
 
@@ -65,7 +65,7 @@ To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/57)
 
 - In-Row Spacing -  8.5 inches for direct seed. 6 plants for transplants. 
 
-- Between-Row Spacing -
+- Between-Row Spacing - 6 ft.
 
 - Field Buffers - 30 ft. 
 
@@ -130,9 +130,9 @@ To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/57)
 
 - Application method (banded on top of the bed, soil incorporation, etc.) - Pre-plant incorporated - except nitrogen. 
 
-- Application timing and frequency -
+- Application timing and frequency - TBD.
 
-- Lab or field personnel
+- Lab or field personnel - Ajit, Daniel. 
 
 
 To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/57)
@@ -188,17 +188,17 @@ To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/57)
 ### Project Maintenance Events
 
 
-- Research treatment application -
+- Research treatment application -  Six (6) Nitrogen treatments, split between **four (4) applications. - TBD. 
 
 - Weeding - PRE: Dual Magnum.** POST: cultivation or hooded applications.
 
-- Scouting -
+- Scouting - Weekly. 
 
 - Sampling -
 
 - Harvesting and Sampling -
 
-- Project removal-
+- Project removal -
 
 
 To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/57)
