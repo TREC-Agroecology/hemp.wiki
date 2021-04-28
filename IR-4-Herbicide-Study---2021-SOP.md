@@ -131,6 +131,10 @@ To Do:  Update [check list](https://github.com/TREC-Agroecology/hemp/issues/76)
 
 - Active ingredient(s) and concentration - 
 
+- Resistance Management: 
+
+- Restricted Entry Interval (REI): 
+
 - Application rate per acre - 0.0825 lb ai/acre.
 
 - Application method (foliar spray, pre-plant broadcast incorporated, shank or drip applied, etc.) - foliar spray.
