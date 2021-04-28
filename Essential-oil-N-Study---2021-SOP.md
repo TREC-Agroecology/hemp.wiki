@@ -77,9 +77,9 @@ To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/57)
 
 - Plastic Mulch? - NA, paper mulch will be used on transplants. 
 
-- Full image of field layout, design, and plot arrangement -
+- Full image of field layout, design, and plot arrangement - Maps and layouts can be found on TEAMS.
 
-- Date to complete land preparation - 
+- Date to complete land preparation - 5/1/2021.
 
 
 To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/57)
@@ -147,7 +147,7 @@ To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/57)
 
 - Resistance Management: Group 15 Herbicide. 
 
-- Restricted Entry Interval (REI): 12 hours.
+- Restricted Entry Interval (REI): 24 hours.
 
 - Application rate per acre - 1 pint.
 
