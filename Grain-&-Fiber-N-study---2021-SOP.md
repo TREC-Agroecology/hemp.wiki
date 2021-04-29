@@ -22,7 +22,7 @@ Plot size: L 25' x W 12'. (300 sqft).
 
 - Projected Planting Date- 5/6 or 5/11.
 
-- Crop(s)- Hemp: Grain and Fiber. cv. Carmagnola Selezionata, grain/fiber, S. Europe (44°N). Yuma, grain/fiber, S. China (10-34°N)
+- Crop(s)- Hemp: Grain and Fiber. cv. Grain/fiber (Carmagnola, Abound, & SS-Beta).
 
 - Irrigation - Solid set: over-head sprinklers. 
 
