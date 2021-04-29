@@ -131,8 +131,10 @@ To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/53)
 4.	150 lbs N/ac 
 5.	200 lbs N/ac 
 6.	250 lbs N/ac.
+
    TSP
 1.      60 lbs P2O5/ac
+
    SOP
 1.      300 lbs K2O/ac
 
