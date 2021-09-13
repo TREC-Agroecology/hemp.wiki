@@ -19,7 +19,7 @@ Total 8 blocks [48 plots to be fertilizer]:
 - 0.82lb x 48 plots = ~40 lbs (39.36lbs). 
 - 0.82lb = ~372g = ~360ml.
 
-## Varieties:				
+# Varieties:				
 1. Han-NE	
 2. Helena			
 3. CFX-1			
