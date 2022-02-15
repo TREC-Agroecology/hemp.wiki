@@ -153,7 +153,7 @@ To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/57)
 
 - Application method (pre-plant broadcast incorporated, shank or drip applied, etc.) - pre-planting, sprayer.
 
-- Application timing and frequency - Once at pre-planting. 
+- Application timing, frequency, and location - Once at pre-planting. Only in the buffer rows. 
 
 - Lab or field personnel - Daniel, Ajit, Jacob.
 
