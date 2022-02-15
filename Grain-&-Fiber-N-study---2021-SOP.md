@@ -164,7 +164,7 @@ To Do: Update [check list](https://github.com/TREC-Agroecology/hemp/issues/53)
 
 - Application method (pre-plant broadcast incorporated, shank or drip applied, etc.) - Post-planting, sprayer.
 
-- Application timing and frequency - Once at post-planting. 
+- Application timing, frequency, and location - Once at post-planting. Applied across the entire plot (mounds and furrows). 
 
 - Lab or field personnel - Daniel, Ajit, Jacob.
 
