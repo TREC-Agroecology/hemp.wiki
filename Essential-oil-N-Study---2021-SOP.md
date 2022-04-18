@@ -1,5 +1,6 @@
-Project Information Overview
+### Project Information Overview
 _
+
 Project Objectives - To determine hemp response to applied nitrogen.
 Project Description - 
 Project Protocol -
@@ -18,7 +19,8 @@ Project Maintenance -
 Equipment needed - Moldboard plow, Harrow disk, others - TBD.
 Field crew assistance - Yes. For irrigation and land preparation.
 _
-Land Request
+
+### Land Request
 _
 Preferred block- Block 10. 
 Section- East* TBD.
@@ -30,7 +32,8 @@ Complete TREC Land Request
 Complete TREC Greenhouse Request
 Request faculty sponsor to complete UFarm request.
 _
-Land Preparation
+
+### Land Preparation
 _
 Cultivation (mowing, moldboard plow, disc and level the field, form raised beds, drilling holes, etc.) -
 Row Length - 25 ft.
@@ -50,7 +53,7 @@ Row Crop
 Plastic Culture
 Fruit Crop
 _
-Irrigation
+### Irrigation
 _
 Drip Tape? (drip placement, emitter spacing, flow-rate GPM/100 ft., etc.) - Drip tape. 2 lines per bed*?
 Solid set? (overhead irrigation, microsprinkler) - Solid set - overhead.
@@ -60,7 +63,8 @@ _
 To Do
 Complete TREC field work request for irrigation.
 _
-Fertilizer Application
+
+### Fertilizer Application
 _
 Label Name -
 Analysis rates (NPK, etc.) -
@@ -71,23 +75,9 @@ Lab or field personnel
 _
 To Do
 Fertilizer request form
+
 _
-Pesticide Application
-_
-Label Name -
-Active ingredient(s) and concentration -
-Application rate per acre -
-Application method (pre-plant broadcast incorporated, shank or drip applied, etc.) -
-Application timing and frequency -
-Lab or field personnel
-_
-To Do
-Worker Protection Standard Training
-Review "Training Workers and Handlers under the 2016 Revision Requirements" by Frederick M. Fishel.
-Found in the TREC network Unit drive > TREC Pesticide Use information > WPS information
-Pesticide request form
-_
-Project Maintenance Events
+### Project Maintenance Events
 _
 Research treatment application -
 Weeding - PRE: Dual Magnum.** POST: cultivation or hooded applications.
@@ -100,7 +90,8 @@ To Do
 Equipment Request
 Complete TREC field work request well ahead of maintenance events.
 _
-Data Collection & Sampling
+
+### Data Collection & Sampling
 _
 Database - TEAMS, GitHub. 
 Data type - 1. 	Rainfall, irrigation, temperature 2. 	Soil moisture 3. 	Mehlich 3 P, pre-plant, 0-6”, block-level 4. 	Total N (dry combustion), pre-plant, 0-6”, block-level 5. 	NO3- & NH4+, pre-plant, 0-6”, block-level 6. 	SOM, pre-plant, 0-6”, block-level 7. 	Soil water holding capacity 8. 	Plants/m2 after emergence 9. 	Leaf tissue nutrient concentrations  (N & P) i.	Stage 1 ii.	Stage 2 iii.	Stage 3 iv.	Stage 4 v.	Stage 5 10. 	Biomass at harvest 11. 	Yield , moisture, test weight 12. 	Mehlich 3 P, post-harvest, 0-6”, plot-level 13. 	Total N (dry combustion), post-harvest, 0-6”, plot-level 14. 	NO3- & NH4+, post-harvest, 0-6”, plot-level 15. 	SOM, post-harvest, 0-6”, plot-level.
@@ -115,7 +106,8 @@ Protocols -
 Timing -
 Logistics -
 _
-Contingencies
+
+### Contingencies
 _
 What important decisions are next to be made or remain a challenge?
 What could possibly go wrong?
