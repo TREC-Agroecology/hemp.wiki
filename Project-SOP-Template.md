@@ -1,32 +1,32 @@
 ### Project Information Overview
 
-To Do: Review [checklist](https://github.com/TREC-Agroecology/hemp/issues/87)
+To Do: Review [checklist](https://github.com/TREC-Agroecology/hemp/issues)
 
-Project Objectives - To evaluate hemp (Cannabis sativa) varieties. 
-Project Description - 9 variety x 3 reps. (30 plots).
-Field size: L 205' x W 66'. (0.31 ac). 
-Plot size: L 25' x W 12'. (300 sqft).
-Field Design - RCB with 4 reps. Blocked by replication.
-Field Diagrams - Maps can be found on TEAMS.
-Projected Start Date- Early May.
-Projected End Date- September/October.
-Project Manager(s)- Daniel, Ajit, Tamara.
-Projected Planting Date- May 3rd, 2022 (5/3/2022).
-Crop(s)- Hemp (Cannabis sativa). 
-Irrigation - Solid set: over-head sprinklers.
-Applications - Pre-plant and split fertilizer (3). Post-plant herbicide.  
-Planting methods - By hand or planters (Earthways). 
-Data Collection & Sampling - Stand establishment and Harvest. 
-Project Maintenance - Weeding as needed. 
-Equipment needed - Moldboard plow, Harrow disk, mound shaper, others - TBD.
-Field crew assistance - Yes. For irrigation and land preparation.
+Project Objectives - 
+Project Description - 
+Field size: 
+Plot size:
+Field Design - 
+Field Diagrams -
+Projected Start Date- 
+Projected End Date- 
+Project Manager(s)- 
+Projected Planting Date- 
+Crop(s)-  
+Irrigation - 
+Applications - 
+Planting methods - 
+Data Collection & Sampling - 
+Project Maintenance - 
+Equipment needed - 
+Field crew assistance - 
 _
 ### Land Request
 
-Preferred block- Block 1.
-Section- Center/ Middle. 
-Area/Acres requested- Total area: L 205' x W 66'. (0.31 ac). 
-Greenhouse - NA.
+Preferred block- 
+Section- 
+Area/Acres requested- Total area: 
+Greenhouse - 
 _
 To Do
 Complete TREC Land Request
@@ -35,17 +35,17 @@ Request faculty sponsor to complete UFarm request.
 _
 ### Land Preparation
 
-Cultivation (mowing, moldboard plow, disc and level the field, form raised beds, drilling holes, etc.) - Standard cultivation.
-Row Length - L 25' x W 12'. (300 sqft).
-In-Row Spacing - ?
-Between-Row Spacing - 1.5' 
+Cultivation (mowing, moldboard plow, disc and level the field, form raised beds, drilling holes, etc.) - 
+Row Length - 
+In-Row Spacing - 
+Between-Row Spacing - 
 Field Buffers - 30-40'. 
-Seeding? (Direct, Broadcast, Incorporated, Drill, Earthway, etc.) - Yes. Earthways.
+Seeding? (Direct, Broadcast, Incorporated, Drill, Earthway, etc.) - 
 Transplants? - No. 
-Support Structure (Rebar, String, etc.) - No.
-Plastic Mulch? - No. 
+Support Structure (Rebar, String, etc.) - 
+Plastic Mulch? -
 Full image of field layout, design, and plot arrangement - Available on TEAMs.
-Date to complete land preparation - 5/2-3.
+Date to complete land preparation - 
 _
 To Do: Update  [checklist](https://github.com/TREC-Agroecology/hemp/issues/87)
 Complete TREC field preparation request
