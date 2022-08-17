@@ -1,6 +1,6 @@
 ### Project Information Overview
 
-* > ### To Do: Review [checklist](https://github.com/TREC-Agroecology/hemp/issues)
+* > #### To Do: Review [checklist](https://github.com/TREC-Agroecology/hemp/issues)
 
 * > Project Objectives - 
 * > Project Description - 
@@ -28,7 +28,7 @@
 * > Area/Acres requested- Total area: 
 * > Greenhouse - 
 
-* > ### To Do:
+* > #### To Do:
 * > Complete TREC Land Request
 * > Complete TREC Greenhouse Request
 * > Request faculty sponsor to complete UFarm request.
@@ -47,7 +47,7 @@
 * > Full image of field layout, design, and plot arrangement - Available on TEAMs.
 * > Date to complete land preparation - 
 
-* > ### To Do: Update  [checklist](https://github.com/TREC-Agroecology/hemp/issues/87)
+* > #### To Do: Update  [checklist](https://github.com/TREC-Agroecology/hemp/issues/87)
 * > Complete TREC field preparation request
 * > Row Crop
 * > Plastic Culture
@@ -61,7 +61,7 @@
           
 * > Irrigation Amount (per application) - 0.5 inch. per week. 
 
-* > ### To Do: Update  [checklist](https://github.com/TREC-Agroecology/hemp/issues/87)
+* > #### To Do: Update  [checklist](https://github.com/TREC-Agroecology/hemp/issues/87)
 * > Complete TREC fieldwork request for irrigation.
 
 ### Fertilizer Application
@@ -73,7 +73,7 @@
 * > Application timing and frequency - 
 * > Lab or field personnel - 
 
-* > ### To Do: Update  [checklist](https://github.com/TREC-Agroecology/hemp/issues/87)
+* > #### To Do: Update  [checklist](https://github.com/TREC-Agroecology/hemp/issues/87)
 * > Fertilizer request form
 
 ### Herbicide Application
@@ -87,7 +87,7 @@
 * > Application timing and frequency - 
 * > Lab or field personnel - 
 
-* > # To Do: Update  [checklist](https://github.com/TREC-Agroecology/hemp/issues/87)
+* > #### To Do: Update  [checklist](https://github.com/TREC-Agroecology/hemp/issues/87)
 * > Worker Protection Standard Training
 * > Review "Training Workers and Handlers under the 2016 Revision Requirements" by Frederick M. Fishel.
 * > Found in the TREC network Unit drive > TREC Pesticide Use information > WPS information
@@ -102,7 +102,7 @@
 * > Harvesting and Sampling - 
 * > Project removal - 
 
-* > ### To Do: Update  [checklist](https://github.com/TREC-Agroecology/hemp/issues/87)
+* > #### To Do: Update  [checklist](https://github.com/TREC-Agroecology/hemp/issues/87)
 * > Equipment Request
 * > Complete TREC fieldwork request well ahead of maintenance events.
 
