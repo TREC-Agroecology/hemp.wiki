@@ -55,11 +55,11 @@
 * > _
 * > ### Irrigation
 
-* > Drip Tape? (drip placement, emitter spacing, flow-rate GPM/100 ft., etc.) - NA.
-* > Solid set? (overhead irrigation, micro-sprinkler) - Solid set: over-head sprinklers.
-* > Irrigation Timing (frequency and trigger) - As needed*
-* >           * [Once per week for the first 2-3 weeks to germinate and establish**].
-* > Irrigation Amount (per application) - 0.5 inch.
+* > Drip Tape? (drip placement, emitter spacing, flow-rate GPM/100 ft., etc.) - 
+* > Solid set? (overhead irrigation, micro-sprinkler) - 
+* > Irrigation Timing (frequency and trigger) -
+* >           
+* > Irrigation Amount (per application) - 0.5 inch. per week. 
 * > _
 * > To Do: Update  [checklist](https://github.com/TREC-Agroecology/hemp/issues/87)
 * > Complete TREC fieldwork request for irrigation.
@@ -67,11 +67,11 @@
 * > ### Fertilizer Application
 
 * > Label Name - SUPER FRUITER. 
-* > Analysis rates (NPK, etc.) - [6-3-16].
-* > Application rate per acre - Target rate of 112lb. 
-* > Application method (banded on top of the bed, soil incorporation, etc.) - Soil incorporation. 
-* > Application timing and frequency - Once before planting. 
-* > Lab or field personnel - Daniel, Ajit, Jose.
+* > Analysis rates (NPK, etc.) -
+* > Application rate per acre - 
+* > Application method (banded on top of the bed, soil incorporation, etc.) - 
+* > Application timing and frequency - 
+* > Lab or field personnel - 
 * > _
 * > To Do: Update  [checklist](https://github.com/TREC-Agroecology/hemp/issues/87)
 * > Fertilizer request form
@@ -79,13 +79,13 @@
 * > ### Herbicide Application
 
 * > Label Name - Dual Magnum.
-* > Active ingredient(s) and concentration - S-metolachlor, benoxacor.
-* > Resistance Management: Group 15 Herbicide.
-* > Restricted Entry Interval (REI): 24 hours.
-* > Application rate per acre - 1 pint.
-* > Application method (pre-plant broadcast incorporated, shank or drip applied, etc.) - pre-planting, sprayer.
-* > Application timing and frequency - Once at pre-planting.
-* > Lab or field personnel - Daniel, Ajit, Jacob.
+* > Active ingredient(s) and concentration - 
+* > Resistance Management: 
+* > Restricted Entry Interval (REI): 
+* > Application rate per acre - 
+* > Application method (pre-plant broadcast incorporated, shank or drip applied, etc.) - 
+* > Application timing and frequency - 
+* > Lab or field personnel - 
 * > _
 * > To Do: Update  [checklist](https://github.com/TREC-Agroecology/hemp/issues/87)
 * > Worker Protection Standard Training
@@ -95,12 +95,12 @@
 * > _
 * > ### Project Maintenance Events
 
-* > Research treatment application - Observational.
-* > Weeding - As needed. 
-* > Scouting - As needed. For rouge plants and pests.
-* > Sampling - THC content? 
+* > Research treatment application - 
+* > Weeding - 
+* > Scouting - 
+* > Sampling - 
 * > Harvesting and Sampling - 
-* > Project removal - September/October. 
+* > Project removal - 
 * > _
 * > To Do: Update  [checklist](https://github.com/TREC-Agroecology/hemp/issues/87)
 * > Equipment Request
@@ -124,12 +124,6 @@
 * > ### Contingencies
 * > _
 * > What important decisions are next to be made or remain a challenge?
-* > - Predicting weather patterns. 
-* > - Making progress despite weather delays/ shifting efforts. 
+
 
 * > What could possibly go wrong?
-* > - Weather delays.
-* > - Changes to experiment, field design/ layout. 
-* > - Equipment issues/ calibration delays. 
-* > - Fertilizer loss: spills, calibration. 
-* > - Planting issues: spilling seed, confirming correct plots. 
