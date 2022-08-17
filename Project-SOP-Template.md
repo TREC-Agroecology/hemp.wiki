@@ -20,7 +20,7 @@
 * > Project Maintenance - 
 * > Equipment needed - 
 * > Field crew assistance - 
-* > _
+_
 ### Land Request
 
 * > Preferred block- 
@@ -32,7 +32,7 @@
 * > Complete TREC Land Request
 * > Complete TREC Greenhouse Request
 * > Request faculty sponsor to complete UFarm request.
-* > _
+_
 ### Land Preparation
 
 * > Cultivation (mowing, moldboard plow, disc and level the field, form raised beds, drilling holes, etc.) - 
@@ -52,7 +52,7 @@
 * > Row Crop
 * > Plastic Culture
 * > Fruit Crop
-* > _
+_
 ### Irrigation
 
 * > Drip Tape? (drip placement, emitter spacing, flow-rate GPM/100 ft., etc.) - 
@@ -63,7 +63,7 @@
 * > _
 * > To Do: Update  [checklist](https://github.com/TREC-Agroecology/hemp/issues/87)
 * > Complete TREC fieldwork request for irrigation.
-* > _
+_
 ### Fertilizer Application
 
 * > Label Name - SUPER FRUITER. 
@@ -72,10 +72,10 @@
 * > Application method (banded on top of the bed, soil incorporation, etc.) - 
 * > Application timing and frequency - 
 * > Lab or field personnel - 
-* > _
+_
 * > To Do: Update  [checklist](https://github.com/TREC-Agroecology/hemp/issues/87)
 * > Fertilizer request form
-* > _
+_
 ### Herbicide Application
 
 * > Label Name - Dual Magnum.
@@ -86,13 +86,13 @@
 * > Application method (pre-plant broadcast incorporated, shank or drip applied, etc.) - 
 * > Application timing and frequency - 
 * > Lab or field personnel - 
-* > _
+_
 * > To Do: Update  [checklist](https://github.com/TREC-Agroecology/hemp/issues/87)
 * > Worker Protection Standard Training
 * > Review "Training Workers and Handlers under the 2016 Revision Requirements" by Frederick M. Fishel.
 * > Found in the TREC network Unit drive > TREC Pesticide Use information > WPS information
 * > Pesticide/Herbicide request form
-* > _
+_
 ### Project Maintenance Events
 
 * > Research treatment application - 
@@ -101,11 +101,11 @@
 * > Sampling - 
 * > Harvesting and Sampling - 
 * > Project removal - 
-* > _
+_
 * > To Do: Update  [checklist](https://github.com/TREC-Agroecology/hemp/issues/87)
 * > Equipment Request
 * > Complete TREC fieldwork request well ahead of maintenance events.
-* > _
+_
 ### Data Collection & Sampling
 
 * > Database - TEAMs, GitHub. 
@@ -120,9 +120,9 @@
 * > Protocols -
 * > Timing -
 * > Logistics -
-* > _
+_
 ### Contingencies
-* > _
+_
 * > What important decisions are next to be made or remain a challenge?
 
 
