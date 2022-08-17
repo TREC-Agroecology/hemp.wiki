@@ -1,4 +1,4 @@
-* > ### Project Information Overview
+### Project Information Overview
 
 * > To Do: Review [checklist](https://github.com/TREC-Agroecology/hemp/issues)
 
@@ -21,7 +21,7 @@
 * > Equipment needed - 
 * > Field crew assistance - 
 * > _
-* > ### Land Request
+### Land Request
 
 * > Preferred block- 
 * > Section- 
@@ -33,7 +33,7 @@
 * > Complete TREC Greenhouse Request
 * > Request faculty sponsor to complete UFarm request.
 * > _
-* > ### Land Preparation
+### Land Preparation
 
 * > Cultivation (mowing, moldboard plow, disc and level the field, form raised beds, drilling holes, etc.) - 
 * > Row Length - 
@@ -53,7 +53,7 @@
 * > Plastic Culture
 * > Fruit Crop
 * > _
-* > ### Irrigation
+### Irrigation
 
 * > Drip Tape? (drip placement, emitter spacing, flow-rate GPM/100 ft., etc.) - 
 * > Solid set? (overhead irrigation, micro-sprinkler) - 
@@ -64,7 +64,7 @@
 * > To Do: Update  [checklist](https://github.com/TREC-Agroecology/hemp/issues/87)
 * > Complete TREC fieldwork request for irrigation.
 * > _
-* > ### Fertilizer Application
+### Fertilizer Application
 
 * > Label Name - SUPER FRUITER. 
 * > Analysis rates (NPK, etc.) -
@@ -76,7 +76,7 @@
 * > To Do: Update  [checklist](https://github.com/TREC-Agroecology/hemp/issues/87)
 * > Fertilizer request form
 * > _
-* > ### Herbicide Application
+### Herbicide Application
 
 * > Label Name - Dual Magnum.
 * > Active ingredient(s) and concentration - 
@@ -93,7 +93,7 @@
 * > Found in the TREC network Unit drive > TREC Pesticide Use information > WPS information
 * > Pesticide/Herbicide request form
 * > _
-* > ### Project Maintenance Events
+### Project Maintenance Events
 
 * > Research treatment application - 
 * > Weeding - 
@@ -106,7 +106,7 @@
 * > Equipment Request
 * > Complete TREC fieldwork request well ahead of maintenance events.
 * > _
-* > ### Data Collection & Sampling
+### Data Collection & Sampling
 
 * > Database - TEAMs, GitHub. 
 * > Data type -
@@ -121,7 +121,7 @@
 * > Timing -
 * > Logistics -
 * > _
-* > ### Contingencies
+### Contingencies
 * > _
 * > What important decisions are next to be made or remain a challenge?
 
